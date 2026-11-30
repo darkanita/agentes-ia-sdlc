@@ -6,7 +6,7 @@ Lecturas opcionales; no reemplazan los laboratorios. Las herramientas cambian r�
 |---|---|
 | 1 | [OpenCode: introducción](https://opencode.ai/docs/) · [Agentes Build y Plan](https://opencode.ai/docs/agents/) · [OpenCode Zen](https://opencode.ai/docs/zen) |
 | 1–2 | Anthropic, [*Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents) (cuándo usar un flujo fijo y cuándo un agente) |
-| 3 | [AGENTS.md](https://agents.md) · [OpenCode: reglas](https://opencode.ai/docs/rules/) |
+| 3 | [AGENTS.md](https://agents.md) · [OpenCode: reglas](https://opencode.ai/docs/rules/) · [LangGraph: introducción](https://docs.langchain.com/oss/python/langgraph/overview) · [LangChain: create_agent](https://docs.langchain.com/oss/python/langchain/agents) |
 | 4 | [OpenCode: permisos](https://opencode.ai/docs/permissions/) · [Model Context Protocol](https://modelcontextprotocol.io) |
 | 5–6 | [OpenAI Python SDK](https://github.com/openai/openai-python) (sirve con Groq y OpenRouter) · [Groq: tool use](https://console.groq.com/docs/tool-use) |
 | 7 | [GitHub Actions: Python](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-python) |

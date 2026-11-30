@@ -9,7 +9,7 @@ El curso trabaja en dos direcciones del ciclo de vida del software, sobre el mis
 
 En las dos, el centro es el **harness** que controla al agente: contexto, herramientas, permisos y verificación, con supervisión humana.
 
-**Todo con herramientas abiertas y capas gratuitas, sin licencias:** [OpenCode](https://opencode.ai) como agente de código, modelos gratuitos de OpenCode Zen, Groq y OpenRouter, Python, GitHub y GitHub Actions. **Solo datos de prueba:** ningún laboratorio usa información institucional.
+**Todo con herramientas abiertas y capas gratuitas, sin licencias:** [OpenCode](https://opencode.ai) como agente de código, modelos gratuitos de OpenCode Zen, Groq y OpenRouter, Python con [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) para construir los agentes, GitHub y GitHub Actions. **Solo datos de prueba:** ningún laboratorio usa información institucional.
 
 ## Cómo está organizada cada sesión
 
@@ -38,10 +38,10 @@ Proyecto aplicado en **parejas mixtas** (una persona del proyecto y una de Siste
 |---|---|---|---|
 | 1 | **Conceptual.** Agentes en general, agentes en el SDLC y el SDLC de un agente; bondades, límites y riesgos; las herramientas del curso | Las dos | — |
 | 2 | **Práctica.** El ciclo del agente en código; OpenCode lleva un reporte de error de punta a punta con aprobación humana; elección del caso | Las dos | **Hito 1:** caso elegido |
-| 3 | El harness I: instrucciones y contexto (`AGENTS.md`, reglas), modelos y costos | 1 | — |
-| 4 | El harness II: herramientas y MCP, permisos y aprobación, sandbox y hooks; el harness del producto | 1 y 2 | **Hito 2:** harness diseñado |
+| 3 | El harness I: instrucciones y contexto, en las dos direcciones. `AGENTS.md` en OpenCode; el agente como grafo de **LangGraph** y sus instrucciones | 1 y 2 | — |
+| 4 | El harness II: herramientas y MCP, permisos y aprobación humana (`interrupt` de LangGraph); el harness del producto | 1 y 2 | **Hito 2:** harness diseñado |
 | 5 | De la historia de usuario a la especificación y al plan con agentes de código; herramientas del agente producto | 1 y 2 | — |
-| 6 | Flujo multiagente supervisado (planificador, ejecutor, revisor); pruebas generadas y revisión humana | 2 | **Hito 3:** producto funcionando |
+| 6 | Flujo multiagente supervisado con LangGraph (planificador, ejecutor, revisor); pruebas generadas y revisión humana | 2 | **Hito 3:** producto funcionando |
 | 7 | Harness de evaluación: casos, criterios de aceptación y métricas en GitHub Actions | 2 | — |
 | 8 | Operar: observabilidad, trazabilidad, costos, seguridad (inyección de instrucciones, información sensible) y gobierno | 2 | **Hito 4:** evaluación en CI |
 | 9 | Taller del proyecto aplicado y guía de adopción | Las dos | — |
