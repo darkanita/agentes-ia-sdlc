@@ -30,6 +30,25 @@ Siga [`preparacion/README.md`](preparacion/README.md) y verifique su máquina:
 python preparacion/verificar_entorno.py --probar-modelo
 ```
 
+## Antes de cada sesión: actualizar el material
+
+En la carpeta del curso, con el entorno activado:
+
+```bash
+git pull
+python -m pip install -r requirements.txt
+```
+
+Si `git pull` dice *"Your local changes would be overwritten"*, guarde sus cambios, actualice y recupérelos:
+
+```bash
+git stash
+git pull
+git stash pop
+```
+
+Su repositorio de práctica (`practica-indicadores`) no se vuelve a crear: conserva sus correcciones y se sigue usando.
+
 ## Cronograma
 
 Proyecto aplicado en **parejas mixtas** (una persona del proyecto y una de Sistemas): un producto agéntico pequeño, construido con ayuda de agentes de código.
