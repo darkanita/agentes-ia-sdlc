@@ -20,7 +20,7 @@ Entender que lo que un agente **sabe** y **debe hacer** se lo damos nosotros, po
 | 0:20 – 0:30 | LangGraph sin IA: estado, nodos y aristas | `demo/01_grafo_sin_llm.py` |
 | 0:30 – 0:55 | El agente de la sesión 2 como grafo, parte por parte | `demo/02_agente_langgraph.py`, `demo/03_create_agent.py` |
 | 0:55 – 1:15 | Instrucciones del agente producto: de "eres útil" a un harness | `demo/instrucciones/` |
-| 1:15 – 1:40 | `AGENTS.md`: las instrucciones del agente de código | `plantillas/AGENTS.md` |
+| 1:15 – 1:40 | `AGENTS.md`: las instrucciones del agente de código | `plantillas/AGENTS.md` y `plantillas/AGENTS.ejemplo.md` |
 | 1:40 – 1:55 | Laboratorio 2: su agente como grafo | `laboratorio/` |
 | 1:55 – 2:00 | Trabajo autónomo | `autonomo/` |
 

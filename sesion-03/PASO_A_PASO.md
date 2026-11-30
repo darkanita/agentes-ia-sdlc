@@ -66,7 +66,9 @@ Otras preguntas para comparar:
 
 ## 4. AGENTS.md: las instrucciones de OpenCode
 
-En su `practica-indicadores` ya existe un `AGENTS.md` (lo generó `/init` en la sesión 2). Mejórelo con la plantilla [`plantillas/AGENTS.md`](plantillas/AGENTS.md): cómo se prueba, reglas del negocio, qué no debe tocar y cómo se trabaja.
+En su `practica-indicadores` ya existe un `AGENTS.md` (lo generó `/init` en la sesión 2). Mejórelo con la plantilla [`plantillas/AGENTS.md`](plantillas/AGENTS.md): estructura, comandos, reglas del negocio, datos, convenciones, cómo se trabaja, qué no debe tocar, cuándo preguntar y qué significa terminado.
+
+Si se atasca, mire el ejemplo completo para este mismo proyecto: [`plantillas/AGENTS.ejemplo.md`](plantillas/AGENTS.ejemplo.md). Úselo para comparar, no para copiar: el objetivo es aprender qué información necesita el agente.
 
 Luego abra `opencode` (con el entorno activado) y, en el agente **Build**, pida:
 
