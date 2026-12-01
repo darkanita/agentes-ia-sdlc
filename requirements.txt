@@ -5,3 +5,6 @@ pytest>=8
 langgraph>=1.2,<2
 langchain>=1.4,<2
 langchain-openai>=1.8,<2
+# Desde la sesión 4: MCP (el adaptador de LangChain aún no soporta mcp 2.x)
+mcp>=1.24,<2
+langchain-mcp-adapters>=0.3,<0.4

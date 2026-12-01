@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "indicadores": {
+        "type": "local",
+        "command": ["python", "../agentes-ia-sdlc/sesion-04/demo/servidor_mcp.py", "--proyecto", "."],
+        "environment": { "ROL": "analista" },
+        "codemode": false
+      }
+    }
+  },
+  "permissions": [
+    { "action": "*", "resource": "*", "effect": "ask" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "read", "resource": "*.env.*", "effect": "deny" },
+    { "action": "shell", "resource": "git status*", "effect": "allow" },
+    { "action": "shell", "resource": "git log*", "effect": "allow" },
+    { "action": "shell", "resource": "git diff*", "effect": "allow" },
+    { "action": "shell", "resource": "git push*", "effect": "deny" },
+    { "action": "indicadores_*", "resource": "*", "effect": "allow" },
+    { "action": "indicadores_guardar_reporte", "resource": "*", "effect": "ask" }
+  ]
+}

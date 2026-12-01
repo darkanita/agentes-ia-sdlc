@@ -51,7 +51,7 @@ def main() -> int:
         print(f"{destino} ya existe: bórrelo o elija otra carpeta.", file=sys.stderr)
         return 1
     origen = AQUI / a.proyecto
-    shutil.copytree(origen, destino, ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", "*.pyc"))
+    shutil.copytree(origen, destino, ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", "*.pyc", "reportes"))
     git(destino, "init", "-q", "-b", "main")
     for fecha, mensaje, rutas in HISTORIAL[a.proyecto]:
         git(destino, "add", "--", *rutas)

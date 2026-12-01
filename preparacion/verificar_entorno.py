@@ -69,7 +69,8 @@ def herramientas() -> None:
 def paquetes() -> None:
     print("\nPaquetes de Python")
     for nombre, modulo in [("openai", "openai"), ("python-dotenv", "dotenv"), ("pytest", "pytest"),
-                           ("langgraph", "langgraph"), ("langchain", "langchain"), ("langchain-openai", "langchain_openai")]:
+                           ("langgraph", "langgraph"), ("langchain", "langchain"), ("langchain-openai", "langchain_openai"),
+                           ("mcp", "mcp"), ("langchain-mcp-adapters", "langchain_mcp_adapters")]:
         try:
             importlib.import_module(modulo)
             informe("OK", nombre)
