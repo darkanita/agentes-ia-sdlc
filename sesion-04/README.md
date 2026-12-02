@@ -20,15 +20,14 @@ En la sesión 3 le dimos al agente **instrucciones**. Hoy decidimos **qué puede
 | Tiempo | Bloque | Material |
 |---|---|---|
 | 0:00 – 0:10 | Entorno al día y repaso de la sesión 3 | `git pull`, `pip install` |
-| 0:10 – 0:25 | El harness II: buenas herramientas, permisos y aprobación | Presentación |
-| 0:25 – 0:45 | MCP: el servidor de indicadores y un cliente a mano | `demo/servidor_mcp.py`, `demo/01_cliente_mcp.py` |
-| 0:45 – 1:00 | Nuestro agente con herramientas MCP y permisos por rol | `demo/02_agente_mcp.py` |
-| 1:00 – 1:15 | El mismo servidor en OpenCode, con permisos | `demo/opencode.json` |
-| 1:15 – 1:35 | Aprobación humana con `interrupt()` | `demo/03_aprobacion_humana.py`, `demo/04_create_agent_hitl.py` |
-| 1:35 – 1:55 | Laboratorio 3 y el hito 2 | `laboratorio/`, `plantillas/HARNESS.md` |
-| 1:55 – 2:00 | Trabajo autónomo | `autonomo/` |
+| 0:10 – 1:05 | **Práctica guiada: LangGraph con OpenCode como tutor**, de un grafo sin IA a un grafo que pausa | [`LANGGRAPH_CON_OPENCODE.md`](LANGGRAPH_CON_OPENCODE.md), `demo/00_pausa_sin_llm.py` |
+| 1:05 – 1:15 | El harness II: buenas herramientas, permisos y aprobación | Presentación |
+| 1:15 – 1:45 | Demo: MCP, permisos por rol y aprobación humana en el agente | `demo/01_cliente_mcp.py`, `demo/02_agente_mcp.py`, `demo/03_aprobacion_humana.py` |
+| 1:45 – 2:00 | Hito 2 y trabajo autónomo | `plantillas/HARNESS.md`, `autonomo/` |
 
-> **Paso a paso de la clase, con los comandos y prompts:** [`PASO_A_PASO.md`](PASO_A_PASO.md)
+El laboratorio 3 y conectar el servidor MCP a OpenCode quedan como trabajo autónomo.
+
+> **Primero:** [`LANGGRAPH_CON_OPENCODE.md`](LANGGRAPH_CON_OPENCODE.md) (práctica guiada). **Después:** [`PASO_A_PASO.md`](PASO_A_PASO.md) (MCP, roles y aprobación).
 
 ## Cómo leer el código de hoy
 
@@ -36,6 +35,7 @@ Lea los archivos en este orden. Cada uno agrega **una sola idea** al anterior:
 
 | Archivo | Qué agrega | Líneas clave |
 |---|---|---|
+| `demo/00_pausa_sin_llm.py` | Un grafo sin IA que se detiene a preguntarle a una persona: `interrupt()`, checkpointer y `Command(resume=...)` | `confirmar`, `InMemorySaver` |
 | `demo/servidor_mcp.py` | Las herramientas de la sesión 3, ahora en un **servidor MCP**. Solo registra las del rol | `POLITICA`, `registrar`, `@registrar(LECTURA)` |
 | `demo/01_cliente_mcp.py` | Hablarle al servidor sin IA: `initialize`, `tools/list`, `tools/call` | `list_tools`, `call_tool` |
 | `demo/comun.py` | Conectar el servidor a LangGraph: sus herramientas llegan como herramientas de LangChain | `herramientas_mcp`, `solo_lectura` |

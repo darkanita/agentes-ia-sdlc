@@ -1,5 +1,7 @@
 # Sesión 4 · Paso a paso
 
+> **Hoy se empieza por la práctica guiada** [`LANGGRAPH_CON_OPENCODE.md`](LANGGRAPH_CON_OPENCODE.md). Este documento es para la segunda parte (la demo de MCP, roles y aprobación) y para el trabajo autónomo: la sección 3 (OpenCode con MCP) y la 5 (laboratorio 3) se hacen en casa.
+
 ## 0. Entorno al día
 
 En la carpeta del curso, con el entorno activado (`(.venv)` al inicio de la terminal):

@@ -1,10 +1,18 @@
 # Trabajo autónomo · antes de la sesión 5
 
-Tiempo estimado: 3 horas.
+Tiempo estimado: 4 horas.
+
+## 0. Si no terminó la práctica guiada
+
+Termine los cuatro pasos de [`LANGGRAPH_CON_OPENCODE.md`](../LANGGRAPH_CON_OPENCODE.md). El laboratorio 3 los usa todos.
 
 ## 1. Laboratorio 3
 
 [`laboratorio/ENUNCIADO.md`](../laboratorio/ENUNCIADO.md): permisos por rol y aprobación humana. Las 12 pruebas en verde.
+
+## 1b. El servidor MCP en OpenCode
+
+Siga la sección 3 de [`PASO_A_PASO.md`](../PASO_A_PASO.md): conecte el servidor `indicadores` a OpenCode en su `practica-indicadores`, compruebe que `guardar_reporte` pide permiso y cambie de rol.
 
 ## 2. Hito 2: el harness diseñado (en pareja)
 
