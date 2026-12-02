@@ -1,6 +1,6 @@
 # Práctica guiada · Aprender LangGraph con OpenCode como tutor
 
-**55 minutos.** Cuatro pasos, de un grafo sin IA hasta un grafo que se detiene a preguntarle a una persona. En cada paso: **predecir → ejecutar → preguntarle a OpenCode → cambiar algo**.
+**55 minutos.** Cinco pasos: un grafo sin IA, cambiarlo, las herramientas por dentro, el agente y un grafo que se detiene a preguntarle a una persona. Después, la docente muestra cómo se arma un **equipo de agentes** (multiagente). En cada paso: **predecir → ejecutar → preguntarle a OpenCode → cambiar algo**.
 
 ## Cómo usar OpenCode como tutor
 
@@ -27,6 +27,7 @@ python -m pip install -r requirements.txt
 mkdir mis-pruebas
 Copy-Item sesion-03\demo\01_grafo_sin_llm.py mis-pruebas\mi_grafo.py
 Copy-Item sesion-04\demo\00_pausa_sin_llm.py mis-pruebas\mi_pausa.py
+Copy-Item sesion-04\demo\herramientas_a_fondo.py mis-pruebas\mis_herramientas.py
 ```
 
 ```bash
@@ -34,11 +35,12 @@ Copy-Item sesion-04\demo\00_pausa_sin_llm.py mis-pruebas\mi_pausa.py
 mkdir -p mis-pruebas
 cp sesion-03/demo/01_grafo_sin_llm.py mis-pruebas/mi_grafo.py
 cp sesion-04/demo/00_pausa_sin_llm.py mis-pruebas/mi_pausa.py
+cp sesion-04/demo/herramientas_a_fondo.py mis-pruebas/mis_herramientas.py
 ```
 
 Abra OpenCode **en la carpeta del curso** (`opencode`) y póngalo en el agente **Plan**.
 
-## Paso 1 · Un grafo sin IA: estado, nodos y aristas (12 min)
+## Paso 1 · Un grafo sin IA: estado, nodos y aristas (10 min)
 
 **Prediga:** el programa evalúa las notas 4.2, 3.0, 2.9 y 7.0. ¿Qué imprime cada una?
 
@@ -59,7 +61,7 @@ Explícame mis-pruebas/mi_grafo.py como si nunca hubiera usado LangGraph. Usa la
 
 **Compruebe que entendió** (responda usted, después confírmelo con OpenCode): si `validar` devolviera `{"resultado": "valida"}` siempre, ¿qué imprimiría con la nota 7.0?
 
-## Paso 2 · Cambiar el grafo: un nodo y una decisión nuevos (12 min)
+## Paso 2 · Cambiar el grafo: un nodo y una decisión nuevos (10 min)
 
 Cambie a **Build** y pida:
 
@@ -76,7 +78,35 @@ python mis-pruebas/mi_grafo.py --dibujar
 
 **Para pensar** (en Plan): `¿Qué error aparece si agrego el nodo pero olvido la arista de "excelente" hacia END? Explícamelo sin cambiar el archivo.` Si quiere, compruébelo usted: borre esa línea, ejecute y vuelva a ponerla.
 
-## Paso 3 · El agente es el mismo tipo de grafo (15 min)
+## Paso 3 · Las herramientas por dentro (15 min)
+
+Un agente usa una herramienta en cuatro momentos: **definir** (`@tool`), **describir** (lo que ve el modelo), **pedir** (el modelo responde `tool_calls`, no ejecuta nada) y **ejecutar** (`ToolNode` devuelve un `ToolMessage`).
+
+**Prediga:** ¿el modelo ve el código de la función? ¿Qué pasa si pide una herramienta que no existe?
+
+```bash
+python mis-pruebas/mis_herramientas.py
+```
+
+**Pregúntele a OpenCode (Plan):**
+
+```
+En mis-pruebas/mis_herramientas.py, explícame los cuatro momentos (definir, describir, pedir, ejecutar). ¿De dónde saca @tool el nombre, la descripción y los parámetros? ¿Para qué sirve el tool_call_id? ¿Por qué con handle_tool_errors=True los errores no detienen el programa?
+```
+
+**Cambie** (Build):
+
+```
+En mis-pruebas/mis_herramientas.py, dentro de crear_herramientas, agrega una herramienta promedio_asignatura(asignatura: str, periodo: str) -> float que calcule el promedio de nota_final de esa asignatura en ese periodo (dos decimales) y que lance ValueError con un mensaje claro si no hay datos. Agrégala a la lista que se devuelve y agrega en el paso 3 un tool_call de ejemplo para Cálculo I en 2026-1. Explícame cada cambio.
+```
+
+Ejecute de nuevo y busque su herramienta en la salida: ¿cómo quedó la descripción que verá el modelo? ¿Qué devolvió?
+
+**Para pensar** (Plan): `Si borro el docstring de promedio_asignatura, ¿qué vería el modelo y por qué eso es un problema?`
+
+> Con llave en `.env`, el paso 3 lo puede hacer un modelo real: `python sesion-04/demo/herramientas_a_fondo.py --con-modelo` (desde el archivo del curso).
+
+## Paso 4 · El agente es el mismo tipo de grafo (10 min)
 
 ```bash
 python sesion-03/demo/02_agente_langgraph.py --simulado
@@ -97,7 +127,7 @@ En la salida de 02_agente_langgraph.py --simulado aparecen líneas ACTUAR, OBSER
 
 **Compruebe que entendió:** ¿qué pasaría si `decidir` devolviera siempre `"herramientas"`? ¿Qué lo detiene? (Pista: `MAX_PASOS`.)
 
-## Paso 4 · Pausar el grafo para que decida una persona (13 min)
+## Paso 5 · Pausar el grafo para que decida una persona (10 min)
 
 Es lo que usa la demo de hoy para que el agente pida permiso antes de guardar un reporte, pero sin IA.
 
@@ -135,8 +165,20 @@ python mis-pruebas/mi_pausa.py --dibujar
 | Nodo | Una función que recibe el estado y devuelve lo que cambia |
 | Arista | "Después de este nodo, sigue este otro" |
 | Arista condicional | Una función que mira el estado y elige el siguiente nodo |
+| Herramienta | Nombre + descripción + esquema de parámetros. El modelo solo **pide** (`tool_calls`); `ToolNode` **ejecuta** y devuelve un `ToolMessage` |
 | Agente | Un grafo con un ciclo: modelo → herramientas → modelo, hasta que el modelo responde |
 | `interrupt()` | Detiene el grafo para que una persona decida |
 | Checkpointer + `thread_id` | Guardan dónde quedó, para retomar con `Command(resume=...)` |
+| Multiagente | Otro grafo donde cada nodo es un agente completo y un supervisor decide quién sigue |
 
-Con esto, siga la demo de la docente: el agente de la sesión 3 con herramientas MCP, permisos por rol y un nodo que pide aprobación ([`PASO_A_PASO.md`](PASO_A_PASO.md), secciones 1, 2 y 4).
+
+## Después: un equipo de agentes (demo de la docente)
+
+```bash
+python sesion-04/demo/05_multiagente.py --simulado
+python sesion-04/demo/05_multiagente.py --dibujar
+```
+
+Un **supervisor** decide quién trabaja: el **analista** (consulta cifras con herramientas) o el **redactor** (escribe el informe, sin herramientas). Cada uno es un agente como el del paso 4, y en el equipo cada agente es un **nodo**. Pregúntele a OpenCode (Plan): `En sesion-04/demo/05_multiagente.py, ¿qué ve cada agente, qué llega al estado compartido y quién decide el siguiente nodo? Compáralo con el agente del paso 4.`
+
+Con esto, siga también la demo de la docente: el agente de la sesión 3 con herramientas MCP, permisos por rol y un nodo que pide aprobación ([`PASO_A_PASO.md`](PASO_A_PASO.md), secciones 1, 2 y 4).

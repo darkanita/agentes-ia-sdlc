@@ -20,9 +20,9 @@ En la sesión 3 le dimos al agente **instrucciones**. Hoy decidimos **qué puede
 | Tiempo | Bloque | Material |
 |---|---|---|
 | 0:00 – 0:10 | Entorno al día y repaso de la sesión 3 | `git pull`, `pip install` |
-| 0:10 – 1:05 | **Práctica guiada: LangGraph con OpenCode como tutor**, de un grafo sin IA a un grafo que pausa | [`LANGGRAPH_CON_OPENCODE.md`](LANGGRAPH_CON_OPENCODE.md), `demo/00_pausa_sin_llm.py` |
-| 1:05 – 1:15 | El harness II: buenas herramientas, permisos y aprobación | Presentación |
-| 1:15 – 1:45 | Demo: MCP, permisos por rol y aprobación humana en el agente | `demo/01_cliente_mcp.py`, `demo/02_agente_mcp.py`, `demo/03_aprobacion_humana.py` |
+| 0:10 – 1:05 | **Práctica guiada: LangGraph con OpenCode como tutor**: grafo sin IA, herramientas por dentro, el agente y un grafo que pausa | [`LANGGRAPH_CON_OPENCODE.md`](LANGGRAPH_CON_OPENCODE.md), `demo/herramientas_a_fondo.py`, `demo/00_pausa_sin_llm.py` |
+| 1:05 – 1:25 | Demo: MCP, permisos por rol y aprobación humana en el agente | `demo/01_cliente_mcp.py`, `demo/02_agente_mcp.py`, `demo/03_aprobacion_humana.py` |
+| 1:25 – 1:45 | Demo: una arquitectura multiagente (supervisor, analista y redactor) | `demo/05_multiagente.py` |
 | 1:45 – 2:00 | Hito 2 y trabajo autónomo | `plantillas/HARNESS.md`, `autonomo/` |
 
 El laboratorio 3 y conectar el servidor MCP a OpenCode quedan como trabajo autónomo.
@@ -35,6 +35,7 @@ Lea los archivos en este orden. Cada uno agrega **una sola idea** al anterior:
 
 | Archivo | Qué agrega | Líneas clave |
 |---|---|---|
+| `demo/herramientas_a_fondo.py` | Una herramienta por dentro, sin modelo: definir (`@tool`), describir (lo que ve el modelo), pedir (`tool_calls`) y ejecutar (`ToolNode`), con errores | `convert_to_openai_tool`, `ToolMessage` |
 | `demo/00_pausa_sin_llm.py` | Un grafo sin IA que se detiene a preguntarle a una persona: `interrupt()`, checkpointer y `Command(resume=...)` | `confirmar`, `InMemorySaver` |
 | `demo/servidor_mcp.py` | Las herramientas de la sesión 3, ahora en un **servidor MCP**. Solo registra las del rol | `POLITICA`, `registrar`, `@registrar(LECTURA)` |
 | `demo/01_cliente_mcp.py` | Hablarle al servidor sin IA: `initialize`, `tools/list`, `tools/call` | `list_tools`, `call_tool` |
@@ -42,6 +43,7 @@ Lea los archivos en este orden. Cada uno agrega **una sola idea** al anterior:
 | `demo/02_agente_mcp.py` | El grafo de la sesión 3, sin cambios, con herramientas MCP | `async with herramientas_mcp(...)` |
 | `demo/03_aprobacion_humana.py` | Un nodo `aprobar` que pausa con `interrupt()` y un checkpointer para retomar | `interrupt`, `Command`, `InMemorySaver` |
 | `demo/04_create_agent_hitl.py` | El atajo: `create_agent` con `HumanInTheLoopMiddleware` | `interrupt_on` |
+| `demo/05_multiagente.py` | Un equipo: cada agente es un nodo y un supervisor decide quién sigue | `supervisor`, `como_nodo`, `Decision` |
 
 ### El vocabulario de hoy
 
@@ -80,6 +82,20 @@ graph TD
     herramientas --> modelo
 ```
 
+### Un equipo de agentes (multiagente)
+
+```mermaid
+graph TD
+    START([inicio]) --> supervisor
+    supervisor -. analista .-> analista[analista<br/>con herramientas]
+    supervisor -. redactor .-> redactor[redactor<br/>sin herramientas]
+    supervisor -. FIN .-> END([fin])
+    analista --> supervisor
+    redactor --> supervisor
+```
+
+Es la arquitectura **supervisor**: un agente por responsabilidad, cada uno con sus instrucciones y sus herramientas, y un nodo que decide quién trabaja. En la sesión 6 la construimos para su caso.
+
 ### Roles de la demo
 
 | Herramienta | Tipo | `analista` | `coordinador` |
@@ -102,6 +118,8 @@ python sesion-04/demo/02_agente_mcp.py --simulado "¿Cuál es el promedio del es
 python sesion-04/demo/02_agente_mcp.py --simulado --rol coordinador "¿Cuál es el promedio del estudiante E10001?"
 python sesion-04/demo/03_aprobacion_humana.py --simulado      # le pregunta si aprueba
 python sesion-04/demo/04_create_agent_hitl.py --simulado
+python sesion-04/demo/herramientas_a_fondo.py
+python sesion-04/demo/05_multiagente.py --simulado
 python -m pytest sesion-04/laboratorio/tests -q                # laboratorio 3: al inicio fallan las 12
 ```
 
