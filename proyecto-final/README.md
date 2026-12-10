@@ -46,6 +46,8 @@ Súbalo a GitHub: cree un repositorio vacío en github.com y siga las instruccio
 
 El orden recomendado: **una historia a la vez** con `/spec`, `/plan` y `/tarea` en OpenCode (sesión 5). La primera herramienta, para el lunes 14.
 
+> El workflow `Pruebas` debe quedar en verde en cada push. Si escribe pruebas de aceptación antes de terminar la historia, márquelas con `@pytest.mark.xfail(reason="historia 0001 en curso")` y quite la marca con la última tarea.
+
 ## 3. Cómo usar OpenCode aquí
 
 Abra OpenCode en su repositorio. Ya tiene los comandos `/spec`, `/plan`, `/tarea` y `/revisar` y un `AGENTS.md` inicial: complételo. Un ejemplo para empezar (agente Build):

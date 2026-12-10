@@ -84,6 +84,11 @@ python -m pytest -q tests/test_alertas.py        # en rojo: la función todavía
 
 Abra `tests/test_alertas.py` y relacione cada prueba con un criterio (CA1, CA2, CA3) y con una respuesta de la coordinadora.
 
+> **Las pruebas de aceptación son la definición de terminado de la HISTORIA, no de cada tarea.** Van a estar en rojo hasta la última tarea, y eso es lo esperado. Por eso:
+> - Haga ahora un primer commit solo con la especificación: `git add specs .opencode` y `git commit -m "Agrega historia, SPEC y PLAN 0001"`.
+> - En cada tarea, el commit lleva el código y las pruebas **de esa tarea**. Una tarea está lista cuando sus pruebas pasan y nada que antes pasaba se rompe.
+> - `tests/test_alertas.py` se sube con la **última** tarea, cuando todo pasa. (En un repositorio con CI, la alternativa es subirlo marcado con `@pytest.mark.xfail` y quitar la marca al final.)
+
 ## 6. Tarea por tarea, la prueba primero (12 min)
 
 ```
@@ -96,10 +101,11 @@ Siga lo que hace y **lea cada cambio antes de aprobarlo**:
 2. ¿El código es el mínimo para esa tarea, o se adelantó a otras?
 3. ¿Corrió **todas** las pruebas al final?
 
-Cuando termine, haga usted el commit (el agente solo lo propone):
+Cuando termine, haga usted el commit (el agente solo lo propone), **sin** las pruebas de aceptación todavía:
 
 ```bash
-git add -A
+git add src tests specs
+git reset tests/test_alertas.py
 git commit -m "<el mensaje que propuso, si le parece bien>"
 ```
 
