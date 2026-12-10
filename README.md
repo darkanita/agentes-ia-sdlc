@@ -51,7 +51,7 @@ Su repositorio de práctica (`practica-indicadores`) no se vuelve a crear: conse
 
 ## Cronograma
 
-Proyecto aplicado **individual**: un sistema de agentes pequeño para el caso que cada persona eligió, construido con ayuda de agentes de código. **Enunciado, fechas y rúbrica: [`TRABAJO_FINAL.md`](TRABAJO_FINAL.md).**
+Proyecto aplicado **individual o en pareja**: un equipo de agentes pequeño para el caso que cada persona eligió, a partir de la plantilla del curso ([`proyecto-final/`](proyecto-final/README.md)) y con ayuda de agentes de código. Cada clase que falta tiene tiempo de taller. **Enunciado, fechas y rúbrica: [`TRABAJO_FINAL.md`](TRABAJO_FINAL.md).**
 
 | Sesión | Tema | Dirección | Hito |
 |---|---|---|---|
@@ -60,8 +60,8 @@ Proyecto aplicado **individual**: un sistema de agentes pequeño para el caso qu
 | 3 | El harness I: instrucciones y contexto, en las dos direcciones. `AGENTS.md` en OpenCode; el agente como grafo de **LangGraph** y sus instrucciones | 1 y 2 | — |
 | 4 | El harness II: herramientas y MCP, permisos y aprobación humana (`interrupt` de LangGraph); arquitecturas multiagente | 1 y 2 | **Hito 2:** harness diseñado |
 | 5 | De la historia de usuario a la especificación y al plan con agentes de código; herramientas del agente producto | 1 y 2 | Enunciado del trabajo final |
-| 6 | Flujo multiagente supervisado con LangGraph; pruebas generadas y revisión humana | 2 | — |
-| 7 | Evaluación (casos, criterios y pruebas en GitHub Actions) y operación segura (inyección de instrucciones, información sensible, costos) | 2 | **Entrega del trabajo final** (al día siguiente) |
+| 6 | El equipo de agentes por dentro (la plantilla): supervisor, agentes y aprobación humana; pruebas generadas y revisión humana · **taller** | 2 | — |
+| 7 | Evaluación (casos, criterios y pruebas en GitHub Actions) y operación segura (inyección de instrucciones, información sensible, costos) · **taller** | 2 | **Entrega del trabajo final** (al día siguiente) |
 | 8 | Presentaciones individuales y hoja de ruta de adopción | Las dos | Presentación |
 
 Se recomienda conocimiento básico de Python y Git.

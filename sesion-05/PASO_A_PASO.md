@@ -122,20 +122,24 @@ cd src && python -m indicadores alertas 2026-1 && python -m indicadores alertas 
 $env:PYTHONPATH="src"; python -m indicadores alertas 2026-1; python -m indicadores alertas 2026-1 --umbral 0.6
 ```
 
-## 8. Su caso: la primera herramienta de su agente (30 min)
+## 8. Taller: su trabajo final (45 min)
 
-1. En el repositorio de su trabajo final:
+Lea primero [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Individual o en pareja.
+
+1. **Su repositorio con la plantilla** (10 min), desde la carpeta del curso:
 
    ```bash
-   python sesion-05/preparar_practica.py ../<su-repositorio>
+   python proyecto-final/crear_proyecto.py ../mi-agente
+   cd ../mi-agente
+   python -m pip install -r requirements.txt
+   python -m pytest -q
    ```
 
-2. Elija **una** herramienta de la tabla de herramientas de su `HARNESS.md` (hito 2). Escriba `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md`: quién la necesita, qué hace, para qué, y 2 o 3 criterios de aceptación.
-3. `/spec specs/0001-<herramienta>`. Pídale a la persona de al lado que haga de "cliente" y responda sus preguntas abiertas (usted hace lo mismo por ella). Usted actualiza y aprueba su SPEC.
-4. `/plan specs/0001-<herramienta>`.
+   Pruebe la demo sin llave y súbalo a GitHub: [`proyecto-final/README.md`](../proyecto-final/README.md). Si ya tenía un repositorio para su caso, use su ruta: el script solo agrega lo que falte.
 
-La herramienta se programa como una **función de Python con sus pruebas**, sobre datos de prueba. En la sesión 6 la convertimos en herramienta de su agente (con `@tool` o MCP) dentro de un sistema multiagente.
+2. **Su primera herramienta** (35 min): elija **una** de la tabla de herramientas de su `HARNESS.md` y, en su repositorio, con OpenCode:
+   - Escriba `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md`: quién la necesita, qué hace, para qué, y 2 o 3 criterios de aceptación.
+   - `/spec specs/0001-<herramienta>`. Pídale a la persona de al lado que haga de "cliente" y responda sus preguntas abiertas (usted hace lo mismo por ella). Usted actualiza y aprueba su SPEC.
+   - `/plan specs/0001-<herramienta>`.
 
-Esta herramienta es el entregable 3 del trabajo final: [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md).
-
-Trabajo para la sesión 6: [`autonomo/INSTRUCCIONES.md`](autonomo/INSTRUCCIONES.md)
+La implementación (`/tarea`, una tarea a la vez) es para el lunes 14: [`autonomo/INSTRUCCIONES.md`](autonomo/INSTRUCCIONES.md).

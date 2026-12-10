@@ -1,8 +1,8 @@
 # Trabajo autónomo · antes de la sesión 6 (lunes 14 de diciembre)
 
-Tiempo estimado: 4 horas.
+Tiempo estimado: 3 horas. Lo más importante es la sección 2.
 
-## 1. Terminar la historia "Asignaturas en alerta"
+## 1. (Opcional) Terminar la historia "Asignaturas en alerta"
 
 En `practica-indicadores`, rama `feature/0001-alertas`:
 
@@ -11,12 +11,12 @@ En `practica-indicadores`, rama `feature/0001-alertas`:
 3. `python -m pytest -q` completo en verde, incluidas las 12 pruebas de `tests/test_alertas.py`.
 4. Integre la rama: `git switch main` y `git merge feature/0001-alertas`. (Si su repositorio está en GitHub, mejor: suba la rama y abra un pull request con la historia en la descripción.)
 
-## 2. La primera herramienta de su agente (entregable 3 del trabajo final)
+## 2. La primera herramienta de su agente (trabajo final)
 
-En el repositorio de su trabajo final, con lo que empezó en clase:
+En el repositorio de su trabajo final (creado con la plantilla), con lo que empezó en clase:
 
 1. `specs/0001-<herramienta>/` con `HISTORIA.md`, `SPEC.md` aprobada y `PLAN.md`.
-2. La herramienta implementada **tarea por tarea** con `/tarea`, como una función de Python con sus pruebas, sobre datos de prueba. Un commit por tarea.
+2. La herramienta implementada **tarea por tarea** con `/tarea` en `src/agente/herramientas.py`, con `@lectura` o `@escritura` y sus pruebas en `tests/`, sobre datos de prueba. Un commit por tarea.
 3. Un `ADR.md` breve: qué arquitectura usará su agente (router, supervisor o jerárquica) y por qué. Use el ejercicio del notebook `sesion-04/complementos/sucursal_bancaria_multiagente.ipynb`.
 
 Preguntas para revisar su trabajo:
