@@ -51,20 +51,18 @@ Su repositorio de práctica (`practica-indicadores`) no se vuelve a crear: conse
 
 ## Cronograma
 
-Proyecto aplicado en **parejas mixtas** (una persona del proyecto y una de Sistemas): un producto agéntico pequeño, construido con ayuda de agentes de código.
+Proyecto aplicado **individual**: un sistema de agentes pequeño para el caso que cada persona eligió, construido con ayuda de agentes de código. **Enunciado, fechas y rúbrica: [`TRABAJO_FINAL.md`](TRABAJO_FINAL.md).**
 
-| Sesión | Tema | Dirección | Hito de la pareja |
+| Sesión | Tema | Dirección | Hito |
 |---|---|---|---|
 | 1 | **Conceptual.** Agentes en general, agentes en el SDLC y el SDLC de un agente; bondades, límites y riesgos; las herramientas del curso | Las dos | — |
 | 2 | **Práctica.** El ciclo del agente en código; OpenCode lleva un reporte de error de punta a punta con aprobación humana; elección del caso | Las dos | **Hito 1:** caso elegido |
 | 3 | El harness I: instrucciones y contexto, en las dos direcciones. `AGENTS.md` en OpenCode; el agente como grafo de **LangGraph** y sus instrucciones | 1 y 2 | — |
-| 4 | El harness II: herramientas y MCP, permisos y aprobación humana (`interrupt` de LangGraph); el harness del producto | 1 y 2 | **Hito 2:** harness diseñado |
-| 5 | De la historia de usuario a la especificación y al plan con agentes de código; herramientas del agente producto | 1 y 2 | — |
-| 6 | Flujo multiagente supervisado con LangGraph (planificador, ejecutor, revisor); pruebas generadas y revisión humana | 2 | **Hito 3:** producto funcionando |
-| 7 | Harness de evaluación: casos, criterios de aceptación y métricas en GitHub Actions | 2 | — |
-| 8 | Operar: observabilidad, trazabilidad, costos, seguridad (inyección de instrucciones, información sensible) y gobierno | 2 | **Hito 4:** evaluación en CI |
-| 9 | Taller del proyecto aplicado y guía de adopción | Las dos | — |
-| 10 | Presentación por parejas y hoja de ruta de adopción | Las dos | **Entrega final** |
+| 4 | El harness II: herramientas y MCP, permisos y aprobación humana (`interrupt` de LangGraph); arquitecturas multiagente | 1 y 2 | **Hito 2:** harness diseñado |
+| 5 | De la historia de usuario a la especificación y al plan con agentes de código; herramientas del agente producto | 1 y 2 | Enunciado del trabajo final |
+| 6 | Flujo multiagente supervisado con LangGraph; pruebas generadas y revisión humana | 2 | — |
+| 7 | Evaluación (casos, criterios y pruebas en GitHub Actions) y operación segura (inyección de instrucciones, información sensible, costos) | 2 | **Entrega del trabajo final** (al día siguiente) |
+| 8 | Presentaciones individuales y hoja de ruta de adopción | Las dos | Presentación |
 
 Se recomienda conocimiento básico de Python y Git.
 

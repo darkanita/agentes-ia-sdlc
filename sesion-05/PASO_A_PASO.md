@@ -122,18 +122,20 @@ cd src && python -m indicadores alertas 2026-1 && python -m indicadores alertas 
 $env:PYTHONPATH="src"; python -m indicadores alertas 2026-1; python -m indicadores alertas 2026-1 --umbral 0.6
 ```
 
-## 8. Su caso: la primera herramienta de su agente (30 min, en pareja)
+## 8. Su caso: la primera herramienta de su agente (30 min)
 
-1. En el repositorio de su pareja:
+1. En el repositorio de su trabajo final:
 
    ```bash
-   python sesion-05/preparar_practica.py ../<repositorio-de-su-pareja>
+   python sesion-05/preparar_practica.py ../<su-repositorio>
    ```
 
-2. Elijan **una** herramienta de la tabla de herramientas de su `HARNESS.md` (hito 2). Escriban `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md`: quién la necesita, qué hace, para qué, y 2 o 3 criterios de aceptación.
-3. `/spec specs/0001-<herramienta>`. Una persona de la pareja hace de "cliente" y responde las preguntas abiertas; la otra actualiza y aprueba la SPEC.
+2. Elija **una** herramienta de la tabla de herramientas de su `HARNESS.md` (hito 2). Escriba `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md`: quién la necesita, qué hace, para qué, y 2 o 3 criterios de aceptación.
+3. `/spec specs/0001-<herramienta>`. Pídale a la persona de al lado que haga de "cliente" y responda sus preguntas abiertas (usted hace lo mismo por ella). Usted actualiza y aprueba su SPEC.
 4. `/plan specs/0001-<herramienta>`.
 
 La herramienta se programa como una **función de Python con sus pruebas**, sobre datos de prueba. En la sesión 6 la convertimos en herramienta de su agente (con `@tool` o MCP) dentro de un sistema multiagente.
+
+Esta herramienta es el entregable 3 del trabajo final: [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md).
 
 Trabajo para la sesión 6: [`autonomo/INSTRUCCIONES.md`](autonomo/INSTRUCCIONES.md)

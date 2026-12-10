@@ -1,7 +1,7 @@
 # HARNESS.md · El harness de nuestro agente
 
 <!--
-PLANTILLA DEL HITO 2. Guárdela en el repositorio de la pareja como HARNESS.md y llénela.
+PLANTILLA DEL HITO 2. Guárdela en su repositorio como HARNESS.md y llénela. Es parte del trabajo final (TRABAJO_FINAL.md).
 El harness es todo lo que rodea al modelo para que el agente sea útil y seguro:
 instrucciones, herramientas, permisos, aprobación humana, límites y manejo de errores.
 Todavía no tiene que estar programado: es el DISEÑO que van a construir en las sesiones 5 y 6.
@@ -9,7 +9,7 @@ Borre estos comentarios al terminar.
 -->
 
 **Caso:** <!-- una línea: qué tarea resuelve y para quién (del README) -->
-**Pareja:** <!-- nombres -->
+**Autor(a):** <!-- nombre -->
 
 ## 1. El grafo del agente
 

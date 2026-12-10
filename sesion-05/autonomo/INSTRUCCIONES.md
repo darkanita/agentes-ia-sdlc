@@ -1,4 +1,4 @@
-# Trabajo autónomo · antes de la sesión 6
+# Trabajo autónomo · antes de la sesión 6 (lunes 14 de diciembre)
 
 Tiempo estimado: 4 horas.
 
@@ -11,21 +11,22 @@ En `practica-indicadores`, rama `feature/0001-alertas`:
 3. `python -m pytest -q` completo en verde, incluidas las 12 pruebas de `tests/test_alertas.py`.
 4. Integre la rama: `git switch main` y `git merge feature/0001-alertas`. (Si su repositorio está en GitHub, mejor: suba la rama y abra un pull request con la historia en la descripción.)
 
-## 2. La primera herramienta de su agente (en pareja)
+## 2. La primera herramienta de su agente (entregable 3 del trabajo final)
 
-En el repositorio de su pareja, con lo que empezaron en clase:
+En el repositorio de su trabajo final, con lo que empezó en clase:
 
 1. `specs/0001-<herramienta>/` con `HISTORIA.md`, `SPEC.md` aprobada y `PLAN.md`.
-2. La herramienta implementada **tarea por tarea** con `/tarea`, como una función de Python con sus pruebas, sobre datos de prueba.
-3. Si les alcanza el tiempo, una segunda herramienta (`specs/0002-...`), en lo posible una de **escritura** (de las que piden aprobación en su `HARNESS.md`).
-4. Envíen el enlace al repositorio por el canal del curso.
+2. La herramienta implementada **tarea por tarea** con `/tarea`, como una función de Python con sus pruebas, sobre datos de prueba. Un commit por tarea.
+3. Un `ADR.md` breve: qué arquitectura usará su agente (router, supervisor o jerárquica) y por qué. Use el ejercicio del notebook `sesion-04/complementos/sucursal_bancaria_multiagente.ipynb`.
 
 Preguntas para revisar su trabajo:
 
 - ¿Las preguntas abiertas las respondió una persona, o el agente las "resolvió" solo?
 - ¿Cada criterio de aceptación tiene una prueba?
-- ¿Alguna tarea quedó tan grande que el agente cambió muchos archivos a la vez? Divídanla.
-- ¿Su `AGENTS.md` necesita una regla nueva después de lo que vieron hacer al agente?
+- ¿Alguna tarea quedó tan grande que el agente cambió muchos archivos a la vez? Divídala.
+- ¿Su `AGENTS.md` necesita una regla nueva después de lo que vio hacer al agente?
+
+Lea el enunciado completo del trabajo final: [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Fecha límite: **jueves 17 de diciembre, 11:59 p. m.**
 
 ## 3. Leer (20 min)
 

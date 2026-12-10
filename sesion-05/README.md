@@ -32,8 +32,8 @@ graph LR
 | 0:00 – 0:10 | Entorno y repaso de la sesión 4 | `git pull` |
 | 0:10 – 0:25 | ¿Por qué especificar si el agente programa? | Presentación |
 | 0:25 – 1:20 | **Práctica guiada:** la historia "Asignaturas en alerta", de la historia al commit, en `practica-indicadores` | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
-| 1:20 – 1:50 | **Su caso:** historia, SPEC y PLAN de la primera herramienta de su agente | `plantillas/`, su `HARNESS.md` |
-| 1:50 – 2:00 | Cierre y trabajo autónomo | [`autonomo/`](autonomo/INSTRUCCIONES.md) |
+| 1:20 – 1:45 | **Su caso:** historia, SPEC y PLAN de la primera herramienta de su agente | `plantillas/`, su `HARNESS.md` |
+| 1:45 – 2:00 | **El trabajo final:** qué se entrega, fechas y rúbrica | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md), [`autonomo/`](autonomo/INSTRUCCIONES.md) |
 
 ## Qué hay en esta carpeta
 
