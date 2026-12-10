@@ -1,6 +1,6 @@
 # Sesión 5 — De la historia de usuario a la especificación y al plan, con agentes de código
 
-**2 horas.** Requisito: `git pull` en la carpeta del curso y su `practica-indicadores` con las pruebas en verde.
+**90 minutos.** Requisito: `git pull` en la carpeta del curso y su `practica-indicadores` con las pruebas en verde.
 
 ## Objetivo
 
@@ -29,11 +29,13 @@ graph LR
 
 | Tiempo | Bloque | Material |
 |---|---|---|
-| 0:00 – 0:10 | Entorno y repaso de la sesión 4 | `git pull` |
-| 0:10 – 0:25 | ¿Por qué especificar si el agente programa? | Presentación |
-| 0:25 – 1:00 | **Práctica guiada:** la historia "Asignaturas en alerta", de la historia al plan, en `practica-indicadores` (pasos 1 a 5; la docente muestra `/tarea` y `/revisar`) | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
-| 1:00 – 1:15 | **El trabajo final:** qué se entrega, fechas, rúbrica y la plantilla | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md), [`proyecto-final/`](../proyecto-final/README.md) |
-| 1:15 – 2:00 | **Taller:** su repositorio con la plantilla y la historia, SPEC y PLAN de su primera herramienta | Paso 8 de [`PASO_A_PASO.md`](PASO_A_PASO.md) |
+| 0:00 – 0:05 | Entorno | `git pull` |
+| 0:05 – 0:15 | ¿Por qué especificar si el agente programa? | Presentación |
+| 0:15 – 0:40 | **Práctica guiada:** la historia "Asignaturas en alerta", de la historia al plan, en `practica-indicadores` (pasos 1 a 4; la docente muestra `/tarea` y `/revisar`) | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
+| 0:40 – 0:55 | **El trabajo final:** qué se entrega, fechas, rúbrica y la plantilla | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md), [`proyecto-final/`](../proyecto-final/README.md) |
+| 0:55 – 1:30 | **Taller:** su repositorio con la plantilla y la historia, SPEC y PLAN de su primera herramienta | Paso 8 de [`PASO_A_PASO.md`](PASO_A_PASO.md) |
+
+**90 minutos.** Los pasos 5 a 7 del paso a paso (pruebas de aceptación, `/tarea`, `/revisar`) quedan para practicar en casa con `practica-indicadores`, o directamente en su trabajo final.
 
 ## Qué hay en esta carpeta
 

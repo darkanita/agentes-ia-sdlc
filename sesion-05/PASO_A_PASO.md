@@ -122,7 +122,7 @@ cd src && python -m indicadores alertas 2026-1 && python -m indicadores alertas 
 $env:PYTHONPATH="src"; python -m indicadores alertas 2026-1; python -m indicadores alertas 2026-1 --umbral 0.6
 ```
 
-## 8. Taller: su trabajo final (45 min)
+## 8. Taller: su trabajo final (35 min)
 
 Lea primero [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Individual o en pareja.
 
@@ -137,7 +137,7 @@ Lea primero [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Individual o en pareja.
 
    Pruebe la demo sin llave y súbalo a GitHub: [`proyecto-final/README.md`](../proyecto-final/README.md). Si ya tenía un repositorio para su caso, use su ruta: el script solo agrega lo que falte.
 
-2. **Su primera herramienta** (35 min): elija **una** de la tabla de herramientas de su `HARNESS.md` y, en su repositorio, con OpenCode:
+2. **Su primera herramienta** (25 min): elija **una** de la tabla de herramientas de su `HARNESS.md` y, en su repositorio, con OpenCode:
    - Escriba `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md`: quién la necesita, qué hace, para qué, y 2 o 3 criterios de aceptación.
    - `/spec specs/0001-<herramienta>`. Pídale a la persona de al lado que haga de "cliente" y responda sus preguntas abiertas (usted hace lo mismo por ella). Usted actualiza y aprueba su SPEC.
    - `/plan specs/0001-<herramienta>`.
