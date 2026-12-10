@@ -96,6 +96,8 @@ graph TD
 
 Es la arquitectura **supervisor**: un agente por responsabilidad, cada uno con sus instrucciones y sus herramientas, y un nodo que decide quién trabaja. En la sesión 6 la construimos para su caso.
 
+**Para profundizar:** [`complementos/sucursal_bancaria_multiagente.ipynb`](complementos/README.md) compara tres arquitecturas (router, supervisor y jerárquica con subgrafos) sobre el mismo caso, con una interfaz que muestra quién le habla a quién.
+
 ### Roles de la demo
 
 | Herramienta | Tipo | `analista` | `coordinador` |
