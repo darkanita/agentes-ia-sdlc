@@ -10,6 +10,8 @@ El agente de ejemplo ya funciona: tiene un supervisor, un agente que consulta, u
 
 ## Un ejemplo: la mesa de ayuda de TI
 
+Es el ejemplo que se muestra resuelto en clase (sesión 6), así que **elija otro caso** para su trabajo.
+
 Hoy el agente de ejemplo hace esto:
 
 > "Busca Cien años de soledad y resérvalo para U001" → busca el libro → **⏸ ¿Aprueba la reserva?** → sí → reserva.

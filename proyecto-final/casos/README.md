@@ -1,6 +1,6 @@
 # Banco de casos del trabajo final
 
-Elija **un** caso. Cada uno trae `CASO.md` (quién lo usa, herramientas sugeridas, peticiones para probar y una historia para empezar) y sus **datos de prueba**. Todos los datos son inventados.
+Elija **un** caso. **`mesa-ayuda` es el ejemplo resuelto que se muestra en clase: elija otro.** Cada uno trae `CASO.md` (quién lo usa, herramientas sugeridas, peticiones para probar y una historia para empezar) y sus **datos de prueba**. Todos los datos son inventados.
 
 | Caso | Nombre | Qué hace el agente |
 |---|---|---|
