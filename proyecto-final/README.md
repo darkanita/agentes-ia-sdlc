@@ -2,19 +2,20 @@
 
 El enunciado, las fechas y la rúbrica están en [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Esta carpeta trae el punto de partida: **un equipo de agentes que ya funciona** (un supervisor, un agente de consultas y uno de acciones con aprobación humana), con pruebas, modo simulado y workflow de GitHub Actions. Usted lo adapta a su caso.
 
-## 1. Crear su repositorio (5 min)
+## 1. Elegir el caso y crear su repositorio (5 min)
 
-Desde la carpeta del curso, con el entorno activado:
+Elija un caso del [banco de casos](casos/README.md): cada uno trae su `CASO.md` (herramientas sugeridas, peticiones para probar y una historia para empezar) y sus datos de prueba. Desde la carpeta del curso, con el entorno activado:
 
 ```bash
 git pull
-python proyecto-final/crear_proyecto.py ../mi-agente
+python proyecto-final/crear_proyecto.py --casos                       # la lista de casos
+python proyecto-final/crear_proyecto.py ../mi-agente --caso mesa-ayuda
 cd ../mi-agente
 python -m pip install -r requirements.txt
 python -m pytest -q                     # 16 pruebas en verde
 ```
 
-Si ya tiene un repositorio para su caso (con su `HARNESS.md` o sus `specs/`), use su ruta: el script solo agrega lo que falte, sin sobrescribir nada.
+Si ya creó su repositorio sin caso, ejecute el mismo comando con su ruta y `--caso`: solo agrega `CASO.md` y los datos del caso, sin sobrescribir nada.
 
 Pruebe la demo sin llave:
 
@@ -37,7 +38,7 @@ Súbalo a GitHub: cree un repositorio vacío en github.com y siga las instruccio
 | Archivo | Qué hace | Qué cambia usted |
 |---|---|---|
 | `src/agente/herramientas.py` | Las herramientas y qué agente tiene cuáles | **Casi todo:** sus herramientas (`@lectura` o `@escritura`) y `HERRAMIENTAS_POR_AGENTE` |
-| `datos/` | Datos de prueba | Los datos de su caso (siempre de prueba) |
+| `datos/` | Datos de prueba | Ya trae los de su caso (`--caso`); cambie `DATOS` en `herramientas.py` para que apunte a ellos |
 | `instrucciones/` | Lo que sabe cada agente y el supervisor | Sus reglas, formato y contexto (sesión 3) |
 | `src/agente/equipo.py` | El supervisor y la lista `AGENTES` | Los nombres y descripciones de sus agentes |
 | `src/agente/modelo.py` | Modelo real o simulado | `GUION_SIMULADO` y `PALABRAS_DE_ACCION`, para que la demo sin llave use sus herramientas |

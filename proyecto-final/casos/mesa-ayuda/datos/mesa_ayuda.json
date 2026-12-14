@@ -1,0 +1,88 @@
+{
+  "tickets": [
+    {
+      "id": "T-101",
+      "usuario": "U01",
+      "categoria": "impresora",
+      "prioridad": "media",
+      "estado": "abierto",
+      "descripcion": "La impresora del piso 2 no imprime"
+    },
+    {
+      "id": "T-102",
+      "usuario": "U02",
+      "categoria": "correo",
+      "prioridad": "alta",
+      "estado": "en_progreso",
+      "descripcion": "No puedo enviar correos"
+    },
+    {
+      "id": "T-103",
+      "usuario": "U01",
+      "categoria": "acceso",
+      "prioridad": "alta",
+      "estado": "cerrado",
+      "descripcion": "Olvidé mi contraseña"
+    },
+    {
+      "id": "T-104",
+      "usuario": "U03",
+      "categoria": "red",
+      "prioridad": "baja",
+      "estado": "abierto",
+      "descripcion": "El wifi de la sala B es lento"
+    },
+    {
+      "id": "T-105",
+      "usuario": "U04",
+      "categoria": "software",
+      "prioridad": "media",
+      "estado": "en_progreso",
+      "descripcion": "Instalar el editor de código"
+    },
+    {
+      "id": "T-106",
+      "usuario": "U02",
+      "categoria": "hardware",
+      "prioridad": "alta",
+      "estado": "abierto",
+      "descripcion": "El portátil no enciende"
+    },
+    {
+      "id": "T-107",
+      "usuario": "U05",
+      "categoria": "correo",
+      "prioridad": "baja",
+      "estado": "cerrado",
+      "descripcion": "Configurar firma de correo"
+    },
+    {
+      "id": "T-108",
+      "usuario": "U03",
+      "categoria": "acceso",
+      "prioridad": "media",
+      "estado": "abierto",
+      "descripcion": "Necesito acceso a la carpeta de proyectos"
+    }
+  ],
+  "usuarios": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05"
+  ],
+  "categorias": [
+    "impresora",
+    "correo",
+    "acceso",
+    "red",
+    "software",
+    "hardware"
+  ],
+  "prioridades": [
+    "baja",
+    "media",
+    "alta"
+  ]
+}

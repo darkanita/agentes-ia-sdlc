@@ -2,21 +2,25 @@
 
 Trabaje en **su repositorio del trabajo final** (por ejemplo `../mi-agente`), con el entorno del curso activado. Use OpenCode en el agente **Build** y lea cada cambio antes de aprobarlo.
 
-## 0. Ponerse al día (5 min)
+## 0. Elegir el caso y crear el repositorio (10 min)
 
 En la carpeta del curso:
 
 ```bash
 git pull
+python proyecto-final/crear_proyecto.py --casos
 ```
 
-**Si todavía no tiene su repositorio** (sesión 5, paso 8):
+Lea los `CASO.md` del [banco de casos](../proyecto-final/casos/README.md) y elija uno (o escriba el suyo con la misma estructura). Luego:
 
 ```bash
-python proyecto-final/crear_proyecto.py ../mi-agente
+python proyecto-final/crear_proyecto.py ../mi-agente --caso <caso>
+cd ../mi-agente
+python -m pip install -r requirements.txt
+python -m pytest -q                           # 16 passed
 ```
 
-**Si lo creó el jueves**, traiga la versión nueva de `tests/test_equipo.py` (ya no depende de las herramientas de la biblioteca, así que no se rompe cuando usted las reemplace):
+**Si ya había creado `../mi-agente` el jueves:** ejecute el mismo comando con `--caso` (solo agrega `CASO.md` y los datos) y traiga la versión nueva de las pruebas del equipo, que ya no dependen de la biblioteca:
 
 ```powershell
 # PowerShell, desde la carpeta del curso
@@ -28,25 +32,40 @@ Copy-Item -Force proyecto-final\plantilla\tests\test_equipo.py ..\mi-agente\test
 cp proyecto-final/plantilla/tests/test_equipo.py ../mi-agente/tests/test_equipo.py
 ```
 
-Luego, en su repositorio: `python -m pytest -q` debe dar **16 passed**. Haga commit: `git commit -am "Actualiza las pruebas del equipo"`.
+Súbalo a GitHub (repositorio vacío en github.com → "push an existing repository") y haga commit de lo que agregó.
 
 ## 1. ¿Dónde estoy? (2 min)
 
 Marque lo que ya tiene. Lo que falte es su plan para hoy.
 
+- [ ] Caso elegido y su `CASO.md` en el repositorio
 - [ ] Repositorio en GitHub con la plantilla y el workflow `Pruebas` visible en Actions
-- [ ] `specs/0001-<herramienta>/` con `HISTORIA.md`, `SPEC.md` **aprobada** y `PLAN.md`
-- [ ] Datos de prueba de su caso en `datos/`
+- [ ] `specs/0001-<herramienta>/` con `HISTORIA.md`, `SPEC.md` **aprobada** y `PLAN.md` (la historia de `CASO.md` es un buen comienzo)
+- [ ] `DATOS` en `herramientas.py` apunta a los datos de su caso
 - [ ] Sus agentes en `AGENTES` y sus instrucciones en `instrucciones/`
 - [ ] Primera herramienta implementada con sus pruebas, un commit por tarea
 
-## 2. Sus datos de prueba (10 min)
+## 2. Su historia y su SPEC (15 min)
+
+Use la historia que trae su `CASO.md` como punto de partida:
+
+```bash
+mkdir -p specs/0001-<herramienta>
+```
+
+Escriba `specs/0001-<herramienta>/HISTORIA.md` con la plantilla `specs/_plantillas/HISTORIA.md` (quién, qué, para qué y 2 o 3 criterios de aceptación). Después, en OpenCode (Build):
 
 ```
-Lee AGENTS.md, src/agente/herramientas.py y datos/biblioteca.json. Mi caso es: <describa su caso en dos líneas>. Crea datos/<nombre>.json con datos SINTÉTICOS para mi caso (entre 5 y 15 registros, con algún caso borde: un registro sin disponibilidad, un valor en cero o un estado poco común). No modifiques ningún otro archivo.
+/spec specs/0001-<herramienta>
 ```
 
-Revise el archivo: ¿son datos inventados? ¿Hay casos borde que le sirvan para las pruebas? En `herramientas.py`, cambie `DATOS` para que apunte a su archivo cuando reemplace las herramientas (paso 4).
+La persona de al lado hace de "cliente" y responde sus preguntas abiertas; usted actualiza la SPEC y la deja **aprobada**. Luego:
+
+```
+/plan specs/0001-<herramienta>
+```
+
+Los datos de su caso ya están en `datos/` (vienen con `--caso`). Si necesita más registros o un caso borde, pídaselos a OpenCode: *"Agrega a datos/<archivo>.json tres registros inventados más, incluido uno con <caso borde>. No modifiques otros archivos."*
 
 ## 3. Sus agentes (10 min)
 
@@ -61,7 +80,7 @@ Revise:
 - `AGENTES` y `HERRAMIENTAS_POR_AGENTE` (en `herramientas.py`) deben tener **los mismos nombres**. La prueba `test_cada_agente_tiene_herramientas_reales` se lo recuerda.
 - Hay un `instrucciones/<agente>.md` por cada agente (`test_cada_agente_tiene_instrucciones`).
 
-## 4. La primera herramienta, desde su PLAN (35 min)
+## 4. La primera herramienta, desde su PLAN (30 min)
 
 Si su SPEC ya está aprobada y tiene PLAN, implemente **tarea por tarea**:
 
@@ -111,4 +130,4 @@ En GitHub, pestaña **Actions**: el workflow `Pruebas` debe quedar en verde.
 
 ## Meta de hoy
 
-Su caso en la plantilla y la **primera herramienta con SPEC, PLAN y pruebas**, en GitHub con el CI en verde. Lo que falte, antes del miércoles: [`autonomo/INSTRUCCIONES.md`](autonomo/INSTRUCCIONES.md).
+Caso elegido, repositorio en GitHub, **SPEC aprobada y PLAN** de su primera herramienta, y esa herramienta empezada con `/tarea`. Lo que falte, antes del miércoles: [`autonomo/INSTRUCCIONES.md`](autonomo/INSTRUCCIONES.md).

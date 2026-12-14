@@ -1,0 +1,90 @@
+{
+  "productos": [
+    {
+      "sku": "P001",
+      "nombre": "Cuaderno cuadriculado",
+      "categoria": "cuadernos",
+      "stock": 120,
+      "stock_minimo": 50,
+      "precio": 4500,
+      "proveedor": "PR1"
+    },
+    {
+      "sku": "P002",
+      "nombre": "Lápiz HB",
+      "categoria": "escritura",
+      "stock": 30,
+      "stock_minimo": 100,
+      "precio": 800,
+      "proveedor": "PR2"
+    },
+    {
+      "sku": "P003",
+      "nombre": "Borrador",
+      "categoria": "escritura",
+      "stock": 0,
+      "stock_minimo": 40,
+      "precio": 600,
+      "proveedor": "PR2"
+    },
+    {
+      "sku": "P004",
+      "nombre": "Carpeta plástica",
+      "categoria": "archivo",
+      "stock": 75,
+      "stock_minimo": 75,
+      "precio": 2500,
+      "proveedor": "PR1"
+    },
+    {
+      "sku": "P005",
+      "nombre": "Marcador permanente",
+      "categoria": "escritura",
+      "stock": 18,
+      "stock_minimo": 20,
+      "precio": 3200,
+      "proveedor": "PR3"
+    },
+    {
+      "sku": "P006",
+      "nombre": "Resma de papel carta",
+      "categoria": "papel",
+      "stock": 200,
+      "stock_minimo": 60,
+      "precio": 18000,
+      "proveedor": "PR3"
+    },
+    {
+      "sku": "P007",
+      "nombre": "Cinta adhesiva",
+      "categoria": "oficina",
+      "stock": 45,
+      "stock_minimo": 30,
+      "precio": 2100,
+      "proveedor": "PR1"
+    },
+    {
+      "sku": "P008",
+      "nombre": "Calculadora básica",
+      "categoria": "oficina",
+      "stock": 5,
+      "stock_minimo": 10,
+      "precio": 25000,
+      "proveedor": "PR2"
+    }
+  ],
+  "proveedores": [
+    {
+      "id": "PR1",
+      "nombre": "Distribuidora Andina"
+    },
+    {
+      "id": "PR2",
+      "nombre": "Papeles del Valle"
+    },
+    {
+      "id": "PR3",
+      "nombre": "Suministros Sol"
+    }
+  ]
+}

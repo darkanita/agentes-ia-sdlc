@@ -1,72 +1,81 @@
-# Trabajo final · Un equipo de agentes para su caso, construido con agentes de código
+# Trabajo final
 
-**Individual o en pareja.** Fecha límite: **jueves 17 de diciembre de 2026, 11:59 p. m.** (después de la última clase). No hay presentación: se evalúa el repositorio.
+**Entrega: jueves 17 de diciembre de 2026, 11:59 p. m.** Individual o en pareja. Sin presentación: se evalúa el repositorio.
 
-Usted adapta **la plantilla del curso** ([`proyecto-final/`](proyecto-final/README.md)) a **su caso**: un equipo de agentes en LangGraph que **ya funciona** (supervisor, agente de consultas y agente de acciones con aprobación humana, pruebas, modo simulado y GitHub Actions). Lo nuevo que usted construye son **sus herramientas** y **su especificación**, con OpenCode como agente de código.
+## En una frase
 
-No se espera un producto grande: se espera uno **pequeño, especificado, con controles y con pruebas**.
+**Elija un caso del [banco de casos](proyecto-final/casos/README.md) y convierta el agente de ejemplo (una biblioteca) en un agente para ese caso, usando OpenCode.**
 
-## Calendario: cada clase tiene tiempo de taller
+El agente de ejemplo ya funciona: tiene un supervisor, un agente que consulta, un agente que hace cambios y **pide permiso antes de hacerlos**, pruebas y CI. Usted cambia lo que es de la biblioteca por lo de su caso.
 
-| Fecha | Clase | Taller en clase | Al terminar el día debería tener |
-|---|---|---|---|
-| **Jueves 10 dic** (90 min) | Historia → SPEC → PLAN con OpenCode · este enunciado | **35 min** | Su repositorio creado con la plantilla y la historia de su primera herramienta |
-| **Lunes 14 dic** (2 h) | El equipo de agentes por dentro: la plantilla, el supervisor y la aprobación | **75 min** | Su caso en la plantilla y la primera herramienta con SPEC, PLAN y pruebas |
-| **Miércoles 16 dic** (90 min) | Evaluación, CI y seguridad (lista de verificación) | **60 min** | Las dos herramientas con pruebas y el CI en verde |
-| **Jueves 17 dic** (2 h) | Taller final | **toda la clase** | README, ADR, `USO_DE_IA.md` y revisión final |
-| **Jueves 17 dic, 11:59 p. m.** | — | — | **Entrega** |
+## Un ejemplo: la mesa de ayuda de TI
 
-## Qué entrega
+Hoy el agente de ejemplo hace esto:
 
-| # | Entregable | Individual | En pareja |
-|---|---|---|---|
-| 1 | **Una historia completa** en `specs/`: `HISTORIA.md`, `SPEC.md` aprobada (sin preguntas abiertas) y `PLAN.md`, implementada con un **commit por tarea** (sesión 5) | 1 historia | 2 historias, una por persona |
-| 2 | **Herramientas propias** de su caso en `src/agente/herramientas.py`, cada una con buena descripción, errores legibles y sus pruebas. **Al menos una de escritura**, que pide aprobación (sesiones 2 a 4) | 2 herramientas | 3 herramientas |
-| 3 | **El equipo adaptado:** las herramientas repartidas entre los agentes, sus instrucciones en `instrucciones/` y un `ADR.md` de 5 líneas que justifique la arquitectura (sesiones 4 y 6) | ✔ | ✔ |
-| 4 | **Pruebas y CI:** `python -m pytest -q` pasa sin llave ni red y el workflow `Pruebas` está en verde (la plantilla ya lo trae) | ✔ | ✔ |
-| 5 | **Documentos:** `README.md` (el caso, cómo ejecutarlo y un ejemplo de ejecución con una consulta, una petición que el agente rechaza o pregunta y una acción que pide aprobación), `AGENTS.md` y `HARNESS.md` actualizados, y `USO_DE_IA.md` con su **hoja de ruta de adopción** | ✔ | `USO_DE_IA.md` con una sección por persona |
+> "Busca Cien años de soledad y resérvalo para U001" → busca el libro → **⏸ ¿Aprueba la reserva?** → sí → reserva.
 
-Y el día de la entrega:
+Al terminar, su agente hace esto (con su caso):
+
+> "¿Cómo va el ticket T-102?" → responde el estado.
+> "Crea un ticket para U04: el monitor parpadea" → **⏸ ¿Aprueba?** → sí → lo crea.
+
+Para llegar ahí:
+
+| Paso | Qué hace | Visto en |
+|---|---|---|
+| 1 | **Crear el repositorio con su caso:** `python proyecto-final/crear_proyecto.py ../mi-agente --caso mesa-ayuda` | Sesión 6 |
+| 2 | **Escribir qué quiere antes de programar:** una historia ("Como técnico de soporte, quiero crear un ticket…"), y con `/spec` y `/plan` de OpenCode, su especificación y su plan | Sesión 5 |
+| 3 | **Programar dos herramientas de su caso** con `/tarea`, cada una con sus pruebas: una que consulta (`consultar_ticket`) y una que escribe y pide permiso (`crear_ticket`) | Sesiones 4 a 6 |
+| 4 | **Ajustar el resto:** a qué agente va cada herramienta, las instrucciones de los agentes y la demo sin llave | Sesión 6 |
+| 5 | **Pruebas en verde** en su computador y en GitHub (el check verde de Actions) | Sesión 7 |
+| 6 | **Cuatro documentos cortos:** `README.md` (qué hace y cómo se ejecuta), `ADR.md` (por qué repartió así las herramientas), `USO_DE_IA.md` (cómo usó OpenCode, qué le corrigió y su hoja de ruta de adopción) y `HARNESS.md` (los controles de su agente) | Sesión 8 |
+
+**En pareja:** dos historias (una por persona) y tres herramientas.
+
+## Qué NO tiene que hacer
+
+- Construir un agente desde cero: el supervisor, los agentes, la aprobación y las pruebas del equipo ya vienen hechos.
+- Usar datos reales, pagar o poner saldo en alguna cuenta: los datos del caso son inventados y la demo funciona sin llave.
+- Presentar.
+
+## Cómo entrega
 
 ```bash
 git tag entrega-final
 git push origin entrega-final
 ```
 
-El repositorio va en GitHub (público, o privado con acceso para `darkanita`). Envíe el enlace por el canal del curso antes de la fecha límite. Lo que se suba después de la etiqueta no se evalúa.
+Y el enlace al repositorio de GitHub en el canal del curso. Si es privado, dé acceso a `darkanita`.
 
-### Las reglas que no se negocian
+## Calendario
 
-- **Solo datos de prueba o sintéticos.** Nada institucional ni de personas reales.
-- **Ninguna llave en el repositorio.** El `.env` ya está en `.gitignore`.
-- **Herramientas gratuitas.** No hace falta (ni se pide) poner saldo en ninguna cuenta.
-- **Se puede demostrar sin llave**: con `--simulado` (adapte `GUION_SIMULADO`) y con las pruebas.
-
-### Opcional (hasta 10 puntos extra, sin pasar de 100)
-
-- Una herramienta servida por un **servidor MCP** y conectada a OpenCode (sesión 4).
-- Una herramienta de **recuperación de documentos** (RAG) sobre documentos de prueba, con una prueba de que recupera el documento correcto.
-- Una **evaluación con el modelo real**: los cinco casos de su `HARNESS.md` ejecutados con un script que reporte cuántos pasan.
-- Una historia o un agente más de lo pedido.
-- Un video corto (2 a 3 minutos) con la demo, enlazado en el README.
+| Clase | Al terminar el día debería tener |
+|---|---|
+| **Lunes 14** (2 h, 75 min de taller) | Caso elegido, repositorio creado, historia y SPEC aprobada, primera herramienta empezada |
+| **Miércoles 16** (90 min, 60 de taller) | Las dos herramientas con pruebas, la demo sin llave con su caso y el check verde en GitHub |
+| **Jueves 17** (2 h, todo taller) | Los cuatro documentos y la revisión final. **Entrega esa noche, 11:59 p. m.** |
 
 ## Cómo se evalúa
 
-Se evalúa **lo que usted agregó** a la plantilla, no la plantilla.
+Se evalúa **lo que usted agrega**, no el agente de ejemplo.
 
-| Criterio | Puntos | Qué se mira |
-|---|---|---|
-| Especificación | 20 | La historia dice quién, qué y para qué; la SPEC no tiene preguntas abiertas; cada criterio de aceptación tiene una prueba; un commit por tarea |
-| Herramientas | 30 | Hacen una cosa, están bien descritas, sus errores se pueden leer, la de escritura pide aprobación y todas tienen pruebas |
-| El equipo adaptado | 20 | Las herramientas están bien repartidas, las instrucciones son de su caso y el ADR justifica la decisión |
-| Pruebas y CI | 10 | Pasan sin llave; el workflow está en verde en `entrega-final` |
-| Documentos y uso responsable de la IA | 20 | README suficiente para ejecutarlo sin preguntar; `AGENTS.md` y `HARNESS.md` coherentes con el código; `USO_DE_IA.md` honesto y concreto, con una hoja de ruta de adopción; sin datos reales ni llaves |
-| **Total** | **100** | Más hasta 10 puntos extra por lo opcional |
+| Qué | Puntos |
+|---|---|
+| Sus herramientas: hacen una cosa, están bien descritas, manejan errores, la de escritura pide permiso y tienen pruebas | 30 |
+| Su especificación: historia, SPEC sin preguntas abiertas, PLAN y un commit por tarea | 20 |
+| Su equipo: cada herramienta en el agente que corresponde, instrucciones de su caso y el ADR | 20 |
+| Sus documentos y el uso responsable de la IA: README que alcanza para ejecutarlo, USO_DE_IA honesto, sin datos reales ni llaves | 20 |
+| Pruebas y CI en verde | 10 |
+| **Total** | **100** |
 
-## Antes de entregar, revise
+Puntos extra (hasta 10): un servidor MCP, una herramienta que busque en documentos (RAG), una evaluación con el modelo real, una historia o un agente más, o un video corto de la demo.
 
-- [ ] `git clone` de su repositorio en otra carpeta, crear el entorno, `pip install -r requirements.txt` y `python -m pytest -q`: ¿pasa?
-- [ ] ¿La demo con `--simulado` usa **sus** herramientas, no las de la biblioteca?
-- [ ] `git log --oneline`: ¿se ve un commit por tarea del plan?
-- [ ] ¿Hay alguna llave, `.env` o dato real en el historial? (`git log -p | grep -i key`)
-- [ ] ¿La etiqueta `entrega-final` está en GitHub y el workflow está en verde?
+## Antes de entregar
+
+- [ ] `python -m pytest -q` pasa y el check de GitHub Actions está en verde.
+- [ ] La demo `--simulado` usa **su** caso, no la biblioteca.
+- [ ] `git log --oneline` muestra un commit por tarea del plan.
+- [ ] No hay llaves, `.env` ni datos reales en el repositorio.
+- [ ] La etiqueta `entrega-final` está en GitHub y el enlace, en el canal.
+
+Las instrucciones detalladas de la plantilla están en [`proyecto-final/README.md`](proyecto-final/README.md).

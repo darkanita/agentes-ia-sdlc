@@ -1,0 +1,67 @@
+{
+  "politica": {
+    "moneda": "COP",
+    "limites_por_dia": {
+      "alimentacion": 120000,
+      "transporte_local": 80000,
+      "hospedaje": 350000
+    },
+    "requiere_factura_desde": 50000,
+    "categorias_no_reembolsables": [
+      "bebidas alcohólicas",
+      "multas"
+    ]
+  },
+  "empleados": [
+    {
+      "id": "E1",
+      "nombre": "Empleado 1",
+      "viaje": "V1"
+    },
+    {
+      "id": "E2",
+      "nombre": "Empleado 2",
+      "viaje": "V2"
+    },
+    {
+      "id": "E3",
+      "nombre": "Empleado 3",
+      "viaje": null
+    }
+  ],
+  "viajes": [
+    {
+      "id": "V1",
+      "destino": "Cali",
+      "dias": 3
+    },
+    {
+      "id": "V2",
+      "destino": "Bogotá",
+      "dias": 2
+    }
+  ],
+  "gastos": [
+    {
+      "id": "G1",
+      "empleado": "E1",
+      "categoria": "hospedaje",
+      "valor": 300000,
+      "tiene_factura": true
+    },
+    {
+      "id": "G2",
+      "empleado": "E1",
+      "categoria": "alimentacion",
+      "valor": 45000,
+      "tiene_factura": false
+    },
+    {
+      "id": "G3",
+      "empleado": "E2",
+      "categoria": "transporte_local",
+      "valor": 95000,
+      "tiene_factura": true
+    }
+  ]
+}

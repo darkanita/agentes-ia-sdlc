@@ -51,7 +51,7 @@ Su repositorio de práctica (`practica-indicadores`) no se vuelve a crear: conse
 
 ## Cronograma
 
-Proyecto aplicado **individual o en pareja**: un equipo de agentes pequeño para el caso que cada persona eligió, a partir de la plantilla del curso ([`proyecto-final/`](proyecto-final/README.md)) y con ayuda de agentes de código. Cada clase que falta tiene tiempo de taller. **Enunciado, fechas y rúbrica: [`TRABAJO_FINAL.md`](TRABAJO_FINAL.md).**
+Proyecto aplicado **individual o en pareja**: cada persona elige un caso del [banco de casos](proyecto-final/casos/README.md) y convierte el agente de ejemplo de la plantilla ([`proyecto-final/`](proyecto-final/README.md)) en un agente para ese caso, con ayuda de OpenCode. Cada clase que falta tiene tiempo de taller. **Enunciado, fechas y rúbrica: [`TRABAJO_FINAL.md`](TRABAJO_FINAL.md).**
 
 | Sesión | Tema | Dirección | Hito |
 |---|---|---|---|

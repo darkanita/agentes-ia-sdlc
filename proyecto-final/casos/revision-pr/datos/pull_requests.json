@@ -1,0 +1,69 @@
+{
+  "pull_requests": [
+    {
+      "numero": 11,
+      "titulo": "Agrega el endpoint de usuarios",
+      "autor": "D1",
+      "estado": "abierto",
+      "archivos": 4,
+      "lineas_cambiadas": 180,
+      "pruebas": "pasan",
+      "revisores": [
+        "D2"
+      ]
+    },
+    {
+      "numero": 12,
+      "titulo": "Corrige el cálculo del total",
+      "autor": "D2",
+      "estado": "abierto",
+      "archivos": 1,
+      "lineas_cambiadas": 12,
+      "pruebas": "fallan",
+      "revisores": []
+    },
+    {
+      "numero": 13,
+      "titulo": "Actualiza dependencias",
+      "autor": "D3",
+      "estado": "fusionado",
+      "archivos": 2,
+      "lineas_cambiadas": 40,
+      "pruebas": "pasan",
+      "revisores": [
+        "D1"
+      ]
+    },
+    {
+      "numero": 14,
+      "titulo": "Refactor del módulo de pagos",
+      "autor": "D1",
+      "estado": "abierto",
+      "archivos": 15,
+      "lineas_cambiadas": 920,
+      "pruebas": "pasan",
+      "revisores": []
+    },
+    {
+      "numero": 15,
+      "titulo": "Documenta la instalación",
+      "autor": "D3",
+      "estado": "cerrado",
+      "archivos": 1,
+      "lineas_cambiadas": 30,
+      "pruebas": "pasan",
+      "revisores": []
+    }
+  ],
+  "comentarios": [
+    {
+      "pr": 11,
+      "autor": "D2",
+      "texto": "Falta validar el correo"
+    }
+  ],
+  "reglas": {
+    "max_lineas_recomendadas": 400,
+    "revisores_minimos": 1
+  }
+}

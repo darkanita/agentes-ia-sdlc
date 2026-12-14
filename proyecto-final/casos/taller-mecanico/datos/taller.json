@@ -1,0 +1,88 @@
+{
+  "servicios": [
+    {
+      "codigo": "S1",
+      "nombre": "Cambio de aceite",
+      "horas": 1
+    },
+    {
+      "codigo": "S2",
+      "nombre": "Revisión de frenos",
+      "horas": 2
+    },
+    {
+      "codigo": "S3",
+      "nombre": "Alineación y balanceo",
+      "horas": 1
+    },
+    {
+      "codigo": "S4",
+      "nombre": "Diagnóstico eléctrico",
+      "horas": 3
+    }
+  ],
+  "mecanicos": [
+    {
+      "id": "M1",
+      "nombre": "Mecánico 1",
+      "especialidades": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "M2",
+      "nombre": "Mecánico 2",
+      "especialidades": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "horario": {
+    "apertura": 8,
+    "cierre": 17,
+    "dias": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes"
+    ]
+  },
+  "citas": [
+    {
+      "id": "C1",
+      "dia": "lunes",
+      "hora": 8,
+      "mecanico": "M1",
+      "servicio": "S2",
+      "placa": "ABC123"
+    },
+    {
+      "id": "C2",
+      "dia": "lunes",
+      "hora": 10,
+      "mecanico": "M2",
+      "servicio": "S4",
+      "placa": "XYZ789"
+    },
+    {
+      "id": "C3",
+      "dia": "martes",
+      "hora": 9,
+      "mecanico": "M1",
+      "servicio": "S1",
+      "placa": "JKL456"
+    },
+    {
+      "id": "C4",
+      "dia": "miércoles",
+      "hora": 14,
+      "mecanico": "M2",
+      "servicio": "S1",
+      "placa": "MNO321"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "servicios": [
+    {
+      "nombre": "api-pagos",
+      "version": "2.3.1",
+      "estado": "operativo",
+      "ambiente": "produccion",
+      "ultimo_despliegue": "2026-12-01"
+    },
+    {
+      "nombre": "api-usuarios",
+      "version": "1.8.0",
+      "estado": "degradado",
+      "ambiente": "produccion",
+      "ultimo_despliegue": "2026-12-10"
+    },
+    {
+      "nombre": "web-tienda",
+      "version": "4.0.2",
+      "estado": "operativo",
+      "ambiente": "produccion",
+      "ultimo_despliegue": "2026-11-28"
+    },
+    {
+      "nombre": "worker-correos",
+      "version": "0.9.5",
+      "estado": "caido",
+      "ambiente": "produccion",
+      "ultimo_despliegue": "2026-12-12"
+    },
+    {
+      "nombre": "api-pagos",
+      "version": "2.4.0",
+      "estado": "operativo",
+      "ambiente": "pruebas",
+      "ultimo_despliegue": "2026-12-11"
+    }
+  ],
+  "versiones_disponibles": {
+    "api-pagos": [
+      "2.3.1",
+      "2.4.0"
+    ],
+    "api-usuarios": [
+      "1.8.0",
+      "1.8.1"
+    ],
+    "web-tienda": [
+      "4.0.2"
+    ],
+    "worker-correos": [
+      "0.9.4",
+      "0.9.5"
+    ]
+  },
+  "reglas": {
+    "congelamiento": [
+      "2026-12-24",
+      "2026-12-31"
+    ],
+    "ambientes": [
+      "pruebas",
+      "produccion"
+    ]
+  }
+}

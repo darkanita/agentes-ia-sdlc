@@ -1,40 +1,33 @@
 # Sesión 6 — El equipo de agentes por dentro, y taller del trabajo final
 
-**Lunes 14 de diciembre · 2 horas.** Requisito: su repositorio del trabajo final creado con la plantilla (sesión 5) y `git pull` en la carpeta del curso.
+**Lunes 14 de diciembre · 2 horas.** Requisito: `git pull` en la carpeta del curso.
 
 ## Objetivo
 
-Salir de clase con **su caso dentro de la plantilla** y la **primera herramienta** funcionando, con su especificación y sus pruebas. Para eso: primero, qué se entrega exactamente; después, cómo está hecho el equipo de agentes y cómo se adapta; y la mayor parte del tiempo, taller.
+Salir de clase con **un caso elegido**, su repositorio creado y la **primera herramienta** empezada, con su especificación. Para eso: primero, qué es el trabajo final y elegir el caso; después, cómo está hecho el agente de ejemplo y cómo se adapta; y la mayor parte del tiempo, taller.
 
 ## Agenda
 
 | Tiempo | Bloque | Material |
 |---|---|---|
-| 0:00 – 0:10 | **El trabajo final:** qué se entrega, cómo se evalúa y dónde debería estar hoy | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md) |
-| 0:10 – 0:45 | **El equipo por dentro:** recorrido por la plantilla, agregar una herramienta con OpenCode y revisar las pruebas que genera | [`proyecto-final/`](../proyecto-final/README.md) |
+| 0:00 – 0:15 | **El trabajo final en una frase** y **elegir el caso** del banco de casos | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md), [`proyecto-final/casos/`](../proyecto-final/casos/README.md) |
+| 0:15 – 0:45 | **El equipo por dentro:** recorrido por la plantilla, agregar una herramienta con OpenCode y revisar las pruebas que genera | [`proyecto-final/`](../proyecto-final/README.md) |
 | 0:45 – 2:00 | **Taller (75 min):** adaptar la plantilla a su caso | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
 
-## Qué se entrega (resumen)
+## El trabajo final en una frase
 
-**Jueves 17 de diciembre, 11:59 p. m.**, con la etiqueta `entrega-final` en GitHub y el enlace en el canal del curso. Sin presentación: se evalúa el repositorio.
+**Elija un caso del [banco de casos](../proyecto-final/casos/README.md) y convierta el agente de ejemplo (una biblioteca) en un agente para ese caso, usando OpenCode.** Todo el detalle, en una página: [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md). Entrega: jueves 17, 11:59 p. m., sin presentación.
 
-| Entregable | Individual | En pareja |
-|---|---|---|
-| Historia completa en `specs/`: `HISTORIA.md`, `SPEC.md` aprobada, `PLAN.md` y un commit por tarea | 1 | 2 |
-| Herramientas propias con pruebas (al menos una de escritura, con aprobación) | 2 | 3 |
-| Equipo adaptado: herramientas repartidas, instrucciones de su caso y `ADR.md` | ✔ | ✔ |
-| `python -m pytest -q` sin llave y el workflow `Pruebas` en verde | ✔ | ✔ |
-| `README.md`, `AGENTS.md`, `HARNESS.md` y `USO_DE_IA.md` (con hoja de ruta de adopción) | ✔ | ✔ |
-
-Rúbrica: especificación 20 · herramientas 30 · equipo adaptado 20 · pruebas y CI 10 · documentos y uso responsable 20. Hasta 10 puntos extra (MCP, RAG, evaluación con el modelo real, una historia o un agente más, video de la demo).
-
-## ¿Dónde debería estar?
-
-| Al terminar | Debería tener |
+| Caso | El agente… |
 |---|---|
-| Hoy, lunes 14 | Su caso en la plantilla (datos, agentes, instrucciones) y la **primera herramienta** con SPEC, PLAN y pruebas |
-| Miércoles 16 | Las **dos herramientas** (o tres en pareja) con pruebas, la demo `--simulado` con su caso y el **CI en verde** |
-| Jueves 17 (clase) | `README.md`, `ADR.md`, `USO_DE_IA.md`, `HARNESS.md` actualizado y la lista de verificación de `TRABAJO_FINAL.md` |
+| `mesa-ayuda` | consulta tickets y crea tickets |
+| `inventario` | consulta existencias y registra pedidos |
+| `taller-mecanico` | consulta disponibilidad y agenda citas |
+| `tareas-equipo` | consulta tareas del sprint y las asigna |
+| `gastos-viaje` | responde la política de gastos y registra gastos |
+| `revision-pr` | resume pull requests y registra comentarios de revisión |
+| `despliegues` | informa el estado de servicios y solicita despliegues |
+| `indicadores-academicos` | el proyecto de las sesiones 2 a 5 |
 
 ## La plantilla en un dibujo
 
