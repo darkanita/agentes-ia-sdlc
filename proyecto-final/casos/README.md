@@ -21,4 +21,4 @@ python proyecto-final/crear_proyecto.py ../mi-agente --caso mesa-ayuda
 
 Si ya creó su repositorio, el mismo comando solo agrega `CASO.md` y los datos del caso, sin tocar lo demás.
 
-¿Tiene una idea propia? También vale: escriba su propio `CASO.md` con la misma estructura y datos inventados.
+¿Tiene una idea propia? También vale: cree el repositorio sin `--caso`, copie [`PLANTILLA_CASO.md`](PLANTILLA_CASO.md) como `CASO.md` en su repositorio, llénelo y ponga sus datos **inventados** en `datos/`. Si prefiere usar su propia plantilla o proyecto, vea lo mínimo que debe cumplir en [`TRABAJO_FINAL.md`](../../TRABAJO_FINAL.md#tres-maneras-de-hacerlo).

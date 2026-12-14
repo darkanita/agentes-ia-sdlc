@@ -6,6 +6,8 @@
 
 **Elija un caso del [banco de casos](proyecto-final/casos/README.md) y convierta el agente de ejemplo (una biblioteca) en un agente para ese caso, usando OpenCode.**
 
+También puede traer **su propio caso** o **su propia plantilla**: vea [Tres maneras de hacerlo](#tres-maneras-de-hacerlo).
+
 El agente de ejemplo ya funciona: tiene un supervisor, un agente que consulta, un agente que hace cambios y **pide permiso antes de hacerlos**, pruebas y CI. Usted cambia lo que es de la biblioteca por lo de su caso.
 
 ## Un ejemplo: la mesa de ayuda de TI
@@ -34,9 +36,31 @@ Para llegar ahí:
 
 **En pareja:** dos historias (una por persona) y tres herramientas.
 
+## Tres maneras de hacerlo
+
+| | Caso | Base | Para quién |
+|---|---|---|---|
+| **A** (recomendada) | Uno del banco | La plantilla del curso | La mayoría: es la ruta que seguimos en clase |
+| **B** | Uno propio | La plantilla del curso | Quien tiene una idea de su trabajo o de su interés |
+| **C** | Uno propio o del banco | Su propia plantilla o proyecto | Quien ya tiene un agente o prefiere armar su estructura |
+
+**B · Caso propio:** cree el repositorio sin `--caso` (`python proyecto-final/crear_proyecto.py ../mi-agente`), copie [`PLANTILLA_CASO.md`](proyecto-final/casos/PLANTILLA_CASO.md) como `CASO.md`, llénelo y ponga sus datos **inventados** en `datos/`. Lo demás es igual que en la opción A.
+
+**C · Plantilla propia:** puede usar su estructura, en Python, y LangGraph u otro framework, siempre que su repositorio cumpla **lo mínimo**:
+
+- [ ] Al menos **dos agentes** coordinados (supervisor, router u otra forma), con el ADR que explica por qué.
+- [ ] Al menos **una herramienta de lectura** y **una de escritura**; la de escritura **pide aprobación humana** antes de ejecutarse.
+- [ ] **Pruebas que no usan red ni llaves** (con un modelo falso o simulado), incluida una que compruebe la pausa de aprobación, y **GitHub Actions en verde**.
+- [ ] Una demo que se puede ejecutar como dice el README (sin llave o con un modelo gratuito, sin pagar nada).
+- [ ] `specs/` con historia, SPEC y PLAN, un commit por tarea, `CASO.md`, datos inventados y los cuatro documentos (`README.md`, `ADR.md`, `USO_DE_IA.md`, `HARNESS.md`).
+
+Con la opción C se evalúa con la misma rúbrica, pero las pruebas del equipo que trae la plantilla (16) las escribe usted, y en clase el apoyo se centra en la plantilla del curso.
+
+**Hoy, en el canal:** su nombre (o la pareja), la opción (A, B o C) y el caso.
+
 ## Qué NO tiene que hacer
 
-- Construir un agente desde cero: el supervisor, los agentes, la aprobación y las pruebas del equipo ya vienen hechos.
+- Construir un agente desde cero (opciones A y B): el supervisor, los agentes, la aprobación y las pruebas del equipo ya vienen hechos.
 - Usar datos reales, pagar o poner saldo en alguna cuenta: los datos del caso son inventados y la demo funciona sin llave.
 - Presentar.
 
@@ -75,7 +99,8 @@ Puntos extra (hasta 10): un servidor MCP, una herramienta que busque en document
 ## Antes de entregar
 
 - [ ] `python -m pytest -q` pasa y el check de GitHub Actions está en verde.
-- [ ] La demo `--simulado` usa **su** caso, no la biblioteca.
+- [ ] La demo usa **su** caso, no la biblioteca.
+- [ ] Opción C: cumple la lista de lo mínimo.
 - [ ] `git log --oneline` muestra un commit por tarea del plan.
 - [ ] No hay llaves, `.env` ni datos reales en el repositorio.
 - [ ] La etiqueta `entrega-final` está en GitHub y el enlace, en el canal.

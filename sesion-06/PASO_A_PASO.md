@@ -11,7 +11,7 @@ git pull
 python proyecto-final/crear_proyecto.py --casos
 ```
 
-Lea los `CASO.md` del [banco de casos](../proyecto-final/casos/README.md) y elija uno (o escriba el suyo con la misma estructura). Luego:
+Lea los `CASO.md` del [banco de casos](../proyecto-final/casos/README.md) y elija uno. También puede traer **su propio caso** o **su propia plantilla** (opciones B y C de [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md#tres-maneras-de-hacerlo)); escriba en el canal su opción y su caso. Luego (opciones A y B):
 
 ```bash
 python proyecto-final/crear_proyecto.py ../mi-agente --caso <caso>
@@ -19,6 +19,10 @@ cd ../mi-agente
 python -m pip install -r requirements.txt
 python -m pytest -q                           # 16 passed
 ```
+
+**Caso propio (B):** el mismo comando sin `--caso`; luego copie `proyecto-final/casos/PLANTILLA_CASO.md` a `../mi-agente/CASO.md`, llénelo y cree sus datos inventados en `datos/`.
+
+**Plantilla propia (C):** abra su repositorio y revise la lista de lo mínimo de `TRABAJO_FINAL.md`. Desde el paso 2 (historia y SPEC) el taller es igual para todos.
 
 **Si ya había creado `../mi-agente` el jueves:** ejecute el mismo comando con `--caso` (solo agrega `CASO.md` y los datos) y traiga la versión nueva de las pruebas del equipo, que ya no dependen de la biblioteca:
 
