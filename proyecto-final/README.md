@@ -11,7 +11,7 @@ git pull
 python proyecto-final/crear_proyecto.py ../mi-agente
 cd ../mi-agente
 python -m pip install -r requirements.txt
-python -m pytest -q                     # 14 pruebas en verde
+python -m pytest -q                     # 16 pruebas en verde
 ```
 
 Si ya tiene un repositorio para su caso (con su `HARNESS.md` o sus `specs/`), use su ruta: el script solo agrega lo que falte, sin sobrescribir nada.
