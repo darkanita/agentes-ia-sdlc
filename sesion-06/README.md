@@ -11,8 +11,8 @@ Salir de clase con **un caso elegido**, su repositorio creado y la **primera her
 | Tiempo | Bloque | Material |
 |---|---|---|
 | 0:00 – 0:20 | **El trabajo final con un ejemplo completo** (mesa de ayuda: qué se entrega) y **elegir el caso** del banco de casos | [`TRABAJO_FINAL.md`](../TRABAJO_FINAL.md), [`proyecto-final/casos/`](../proyecto-final/casos/README.md) |
-| 0:20 – 0:45 | **El equipo por dentro:** recorrido por la plantilla, agregar una herramienta con OpenCode y revisar las pruebas que genera | [`proyecto-final/`](../proyecto-final/README.md) |
-| 0:45 – 2:00 | **Taller (75 min):** adaptar la plantilla a su caso | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
+| 0:20 – 0:55 | **El equipo por dentro** y **multiagente con RAG** ([`multiagente-rag/`](multiagente-rag/README.md): un agente que busca en documentos con ChromaDB y cita la fuente): recorrido por la plantilla, agregar una herramienta con OpenCode y revisar las pruebas que genera | [`proyecto-final/`](../proyecto-final/README.md) |
+| 0:55 – 2:00 | **Taller (65 min):** adaptar la plantilla a su caso | [`PASO_A_PASO.md`](PASO_A_PASO.md) |
 
 ## El trabajo final en una frase
 

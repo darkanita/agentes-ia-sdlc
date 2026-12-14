@@ -1,0 +1,9 @@
+{
+  "libros": [
+    {"codigo": "L001", "titulo": "Cien años de soledad", "autor": "Gabriel García Márquez", "disponibles": 2},
+    {"codigo": "L002", "titulo": "La vorágine", "autor": "José Eustasio Rivera", "disponibles": 0},
+    {"codigo": "L003", "titulo": "María", "autor": "Jorge Isaacs", "disponibles": 1},
+    {"codigo": "L004", "titulo": "El coronel no tiene quien le escriba", "autor": "Gabriel García Márquez", "disponibles": 3}
+  ],
+  "usuarios": ["U001", "U002", "U003"]
+}
