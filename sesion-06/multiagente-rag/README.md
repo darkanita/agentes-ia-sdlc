@@ -48,7 +48,7 @@ En macOS o Linux, `PYTHONPATH=src python -m agente "..." --simulado`. Con su lla
 | `RAG_EMBEDDINGS` | Qué usa | Cuándo |
 |---|---|---|
 | `local` (por defecto) | `all-MiniLM-L6-v2` de Chroma, corre en su computador. **Se descarga la primera vez (unos 80 MB).** | La demo |
-| `sencillo` | Un vector de palabras hecho en `rag.py`, sin descargas. No entiende sinónimos. | Pruebas, CI, o sin internet |
+| `sencillo` | Un vector de palabras hecho en `rag.py`, sin descargas. No entiende sinónimos. | Pruebas o sin internet |
 
 Si cambia de embeddings, revise `DISTANCIA_MAXIMA` en `rag.py` con `python -m agente.rag "pregunta"`: por encima de esa distancia el agente responde que no está en los documentos.
 

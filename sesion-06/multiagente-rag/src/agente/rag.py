@@ -11,7 +11,7 @@
 Embeddings (variable RAG_EMBEDDINGS):
   - "local" (por defecto): el modelo all-MiniLM-L6-v2 de Chroma, que corre en su computador.
     Se descarga solo la primera vez (unos 80 MB). Sin llave y sin pagar.
-  - "sencillo": un vector de palabras hecho aquí mismo, sin descargas. Lo usan las pruebas y el CI.
+  - "sencillo": un vector de palabras hecho aquí mismo, sin descargas. Lo usan las pruebas.
     No entiende sinónimos: es solo para probar sin red.
 
     python -m agente.rag "¿Cuántos días dura el préstamo?"     → muestra los fragmentos y sus distancias

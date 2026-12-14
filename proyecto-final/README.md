@@ -31,7 +31,7 @@ PYTHONPATH=src python -m agente "Busca Cien años de soledad y resérvalo para U
 
 El supervisor llama al agente de consultas, luego al de acciones, y el grafo **se pausa** para preguntarle si aprueba la reserva.
 
-Súbalo a GitHub: cree un repositorio vacío en github.com y siga las instrucciones de "push an existing repository". En la pestaña **Actions** verá el workflow `Pruebas`.
+Súbalo a GitHub: cree un repositorio vacío en github.com y siga las instrucciones de "push an existing repository". Así entrega (no se usa GitHub Actions).
 
 ## 2. Qué cambiar para su caso
 

@@ -43,7 +43,7 @@ Súbalo a GitHub (repositorio vacío en github.com → "push an existing reposit
 Marque lo que ya tiene. Lo que falte es su plan para hoy.
 
 - [ ] Caso elegido y su `CASO.md` en el repositorio
-- [ ] Repositorio en GitHub con la plantilla y el workflow `Pruebas` visible en Actions
+- [ ] Repositorio en GitHub con la plantilla
 - [ ] `specs/0001-<herramienta>/` con `HISTORIA.md`, `SPEC.md` **aprobada** y `PLAN.md` (la historia de `CASO.md` es un buen comienzo)
 - [ ] `DATOS` en `herramientas.py` apunta a los datos de su caso
 - [ ] Sus agentes en `AGENTES` y sus instrucciones en `instrucciones/`
@@ -123,14 +123,14 @@ En `src/agente/modelo.py`, ajuste `GUION_SIMULADO` (qué herramienta usa el agen
 $env:PYTHONPATH="src"; python -m agente "<una petición de su caso>" --simulado
 ```
 
-## 6. Subir y ver el CI (3 min)
+## 6. Pruebas en verde y subir (3 min)
 
 ```bash
 python -m pytest -q
 git push
 ```
 
-En GitHub, pestaña **Actions**: el workflow `Pruebas` debe quedar en verde.
+Las pruebas deben pasar en su computador antes de cada `git push`. No se usa GitHub Actions.
 
 ## Meta de hoy
 
