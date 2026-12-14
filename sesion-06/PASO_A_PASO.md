@@ -2,6 +2,8 @@
 
 Trabaje en **su repositorio del trabajo final** (por ejemplo `../mi-agente`), con el entorno del curso activado. Use OpenCode en el agente **Build** y lea cada cambio antes de aprobarlo.
 
+> **Demo de multiagente con RAG (la de la clase):** su paso a paso está en [`multiagente-rag/README.md`](multiagente-rag/README.md#paso-a-paso-para-ejecutar-la-demo).
+
 ## 0. Elegir el caso y crear el repositorio (10 min)
 
 En la carpeta del curso:

@@ -25,23 +25,63 @@ flowchart LR
 | `instrucciones/reglamento.md` | Responder solo con los fragmentos, citar la fuente y decir "no está" si no está. |
 | `tests/test_rag.py` | Recupera el fragmento correcto, no inventa si no está, cita la fuente (sin red). |
 
-## Ejecutar
+## Paso a paso para ejecutar la demo
 
-```bash
-python -m pip install -r requirements.txt     # incluye chromadb
-python -m pytest -q                           # 28 passed (sin red: embeddings "sencillo")
-```
+Desde la raíz del repositorio del curso, con su entorno virtual activado.
+
+**1. Entrar a la carpeta e instalar** (una sola vez; incluye `chromadb`):
 
 ```powershell
-# PowerShell
-$env:PYTHONPATH="src"
+cd sesion-06\multiagente-rag
+python -m pip install -r requirements.txt
+```
+
+**2. Comprobar que todo funciona** (sin red):
+
+```powershell
+python -m pytest -q          # 28 passed
+```
+
+**3. Decirle a Python dónde está el código** (en cada terminal nueva):
+
+```powershell
+$env:PYTHONPATH="src"        # macOS o Linux: export PYTHONPATH=src
+```
+
+**4. Ver la búsqueda sola: fragmentos y distancias.** La primera vez descarga el modelo de embeddings (unos 80 MB):
+
+```powershell
+python -m agente.rag "¿Puedo renovar un libro?"
+python -m agente.rag "¿Hay parqueadero para bicicletas?"
+```
+
+Distancia cercana a 0 = mismo sentido. Por encima de `DISTANCIA_MAXIMA` el fragmento se descarta.
+
+**5. Ver el equipo:** el supervisor con los tres agentes.
+
+```powershell
+python -m agente --dibujar --simulado
+```
+
+**6. La demo con el agente:**
+
+```powershell
 python -m agente "¿Cuántos días puedo tener un libro prestado?" --simulado
 python -m agente "¿Hay parqueadero para bicicletas?" --simulado
 python -m agente "Busca Cien años de soledad, resérvalo para U001 y dime cuánto es la multa por retraso" --simulado
-python -m agente.rag "¿Puedo renovar un libro?"        # solo la búsqueda: fragmentos y distancias
 ```
 
-En macOS o Linux, `PYTHONPATH=src python -m agente "..." --simulado`. Con su llave en `.env`, sin `--simulado`, el modelo real redacta la respuesta citando la fuente.
+En la tercera, el grafo se pausa antes de reservar: responda `s` o `n`.
+
+**7. (Opcional) Con modelo real:** copie `.env.ejemplo` a `.env`, ponga su llave gratuita y repita el paso 6 **sin** `--simulado`. El modelo redacta la respuesta y cita la fuente.
+
+**Si algo falla:**
+
+| Problema | Solución |
+|---|---|
+| `No module named agente` | Le faltó el paso 3 en esa terminal |
+| `No module named chromadb` | Repita el paso 1 con el entorno virtual activado |
+| No descarga el modelo (sin internet) | `$env:RAG_EMBEDDINGS="sencillo"` y repita |
 
 ## Los embeddings
 
