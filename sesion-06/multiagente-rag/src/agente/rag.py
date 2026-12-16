@@ -11,6 +11,8 @@
 Embeddings (variable RAG_EMBEDDINGS):
   - "local" (por defecto): el modelo all-MiniLM-L6-v2 de Chroma, que corre en su computador.
     Se descarga solo la primera vez (unos 80 MB). Sin llave y sin pagar.
+  - "multilingue": paraphrase-multilingual-MiniLM-L12-v2 (open source, entiende español), con
+    sentence-transformers. Es el modelo de la sesión 7. Se descarga la primera vez (unos 470 MB).
   - "sencillo": un vector de palabras hecho aquí mismo, sin descargas. Lo usan las pruebas.
     No entiende sinónimos: es solo para probar sin red.
 
@@ -34,7 +36,8 @@ from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")  # por si RAG_EMBEDDINGS está en .env
 DOCUMENTOS = Path(__file__).resolve().parents[2] / "documentos"
-DISTANCIA_MAXIMA = {"local": 0.75, "sencillo": 0.85}  # más lejos que esto: "no está en los documentos"
+MODELO_MULTILINGUE = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+DISTANCIA_MAXIMA = {"local": 0.75, "multilingue": 0.6, "sencillo": 0.85}  # más lejos que esto: "no está en los documentos"
 VACIAS = set("a al como con cual cuales cuando de del dime el en es hay la las lo los mas me mi no o para pero por puedo que se si sin su sus un una y ya".split())
 
 
@@ -86,6 +89,9 @@ def tipo_de_embeddings() -> str:
 def _embeddings():
     if tipo_de_embeddings() == "sencillo":
         return EmbeddingSencillo()
+    if tipo_de_embeddings() == "multilingue":   # pip install sentence-transformers
+        from chromadb.utils.embedding_functions import SentenceTransformerEmbeddingFunction
+        return SentenceTransformerEmbeddingFunction(model_name=MODELO_MULTILINGUE, normalize_embeddings=True)
     from chromadb.utils.embedding_functions import DefaultEmbeddingFunction
     return DefaultEmbeddingFunction()   # all-MiniLM-L6-v2 en ONNX, local
 

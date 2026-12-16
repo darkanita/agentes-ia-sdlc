@@ -88,6 +88,7 @@ En la tercera, el grafo se pausa antes de reservar: responda `s` o `n`.
 | `RAG_EMBEDDINGS` | Qué usa | Cuándo |
 |---|---|---|
 | `local` (por defecto) | `all-MiniLM-L6-v2` de Chroma, corre en su computador. **Se descarga la primera vez (unos 80 MB).** | La demo |
+| `multilingue` | `paraphrase-multilingual-MiniLM-L12-v2` (open source, entiende español) con `sentence-transformers`. Se descarga una vez (~470 MB). Requiere `pip install sentence-transformers`. | El modelo de la sesión 7 |
 | `sencillo` | Un vector de palabras hecho en `rag.py`, sin descargas. No entiende sinónimos. | Pruebas o sin internet |
 
 Si cambia de embeddings, revise `DISTANCIA_MAXIMA` en `rag.py` con `python -m agente.rag "pregunta"`: por encima de esa distancia el agente responde que no está en los documentos.
