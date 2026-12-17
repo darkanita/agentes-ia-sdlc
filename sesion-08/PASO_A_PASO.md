@@ -18,11 +18,11 @@ Copie los ❌ en un papel o en un issue de su repositorio. **Orden de ataque** (
 | 4 | Documentos y uso responsable | 20 | README, ADR, USO_DE_IA (con hoja de ruta) y HARNESS |
 | 5 | Pruebas en verde | 10 | `python -m pytest -q` |
 
-## 2. Taller con paradas (70 min)
+## 2. Taller con paradas (65 min)
 
 - **Parada 1 · 0:45:** herramientas con pruebas y `python -m pytest -q` en verde. Commit.
 - **Parada 2 · 1:10:** la demo `--simulado` con su caso (una consulta, un error y una acción con pausa) pegada en el README. Commit.
-- **Parada 3 · 1:30:** documentos llenos y todo con commit. Corra otra vez el verificador.
+- **Parada 3 · 1:25:** documentos llenos y todo con commit. Corra otra vez el verificador.
 
 Si se atasca más de 10 minutos en algo, pida ayuda: vale más entregar completo que perfecto.
 

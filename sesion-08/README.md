@@ -6,9 +6,9 @@
 |---|---|
 | 0:00 – 0:10 | Qué se entrega y cómo se evalúa · el verificador de la entrega |
 | 0:10 – 0:20 | Cada quien corre el verificador y arma su lista de pendientes |
-| 0:20 – 1:30 | **Taller** con tres paradas: 0:45 herramientas y pruebas · 1:10 demo y documentos · 1:30 todo con commit |
-| 1:30 – 1:45 | **Ensayo de entrega**: etiqueta, push y enlace en el canal |
-| 1:45 – 2:00 | Cierre del curso |
+| 0:20 – 1:25 | **Taller** con tres paradas: 0:45 herramientas y pruebas · 1:10 demo y documentos · 1:25 todo con commit |
+| 1:25 – 1:40 | **Ensayo de entrega**: etiqueta, push y enlace en el canal |
+| 1:40 – 2:00 | Cierre: [lo que vimos y qué sigue](RESUMEN_Y_QUE_SIGUE.md) |
 
 ## El verificador de la entrega
 
