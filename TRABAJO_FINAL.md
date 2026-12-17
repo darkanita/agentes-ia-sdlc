@@ -98,6 +98,8 @@ Puntos extra (hasta 10): un servidor MCP, una herramienta que busque en document
 
 ## Antes de entregar
 
+Corra el verificador (desde el repositorio del curso, después de `git pull`): `python proyecto-final/verificar_entrega.py ../mi-agente` (opción C: agregue `--plantilla-propia`).
+
 - [ ] `python -m pytest -q` pasa en su computador.
 - [ ] La demo usa **su** caso, no la biblioteca.
 - [ ] Opción C: cumple la lista de lo mínimo.
